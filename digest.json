@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20",
+  "generated": "2026-11-23",
   "meta": {
     "feed": "nvda_stock",
     "title": "NVDA Stock Digest",
@@ -22,6 +22,197 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-23",
+      "title": "NVDA stock digest",
+      "intro_html": "<p>The sub is still about Jensen Huang's return, now with Washington in the thread: a screenshot of a Trump post asking the board to rehire him is the top post, and a second thread says Treasury Secretary Bessent softened his call for an outside CEO. Nothing on the board's side changed that I could confirm. Two low-score posts claim he was reinstated, and I found no sign of it. The one product item with a company announcement behind it is Lambda's co-packaged optics deployment. This run was thin on checkable news: the SEC and Newsroom pages could not be fetched, so official sources were checked by search only.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The top post of the run, 272 points, says President Trump posted that he hopes NVIDIA's board rehires Huang, and a second thread says Bessent has walked back his call for an outside CEO.</strong>",
+              "html": "<p><strong>The top post of the run, 272 points, says President Trump posted that he hopes NVIDIA's board rehires Huang, and a second thread says Bessent has walked back his call for an outside CEO.</strong> Both are posted as screenshots or paraphrase, and I could not source either to the original.</p>\n<ul>\n<li><strong>Why it matters:</strong> The board said on 17 November that it does not intend to reinstate Huang. Public pressure from the White House and shareholders is now the live question on the sub, and the board has not answered it publicly as far as I found.</li>\n<li><strong>What to watch:</strong> any board statement on Huang or a named successor; the 10-Q, which the CFO commentary says will be filed &quot;in the coming weeks&quot;.</li>\n<li><strong>Numbers:</strong> none verified. A 71-point post says a Methuselah Advisors letter to the board argues the board has destroyed &quot;over $1.4 trillion (~36%)&quot; in market value; that is the poster's summary of the letter, not read at source.</li>\n<li><strong>Caveats:</strong> The Trump post is a screenshot in a <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y37k97/\" target=\"_blank\" rel=\"noopener noreferrer\">272-point thread</a>; the poster adds &quot;This is a negotiation I think&quot;, which is a guess. A search found Al Jazeera reporting a different Truth Social post, with Trump praising Huang and suggesting another candidate, and a Motley Fool piece saying Trump &quot;wouldn't mind&quot; Huang returning, so the coverage I found does not agree on what he said. In <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y2wsbn/\" target=\"_blank\" rel=\"noopener noreferrer\">the Bessent thread</a> the quote is &quot;Well, Jensen is on the outside now&quot;, said to be from Face the Nation. A commenter in another thread pastes the same exchange with a YouTube link. My search found Bessent's earlier Fox News interview (Al Jazeera, Axios) but no Face the Nation coverage. The Methuselah letter was found only through the poster's Yahoo link, which I did not open, and a search for it returned nothing.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.aljazeera.com/news/2026/11/15/us-treasury-chief-calls-for-outsider-to-lead-embattled-tech-firm-nvidia\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera on Bessent's call for an outside CEO</a></li>\n</ul>",
+              "text": "The top post of the run, 272 points, says President Trump posted that he hopes NVIDIA's board rehires Huang, and a second thread says Bessent has walked back his call for an outside CEO. Both are posted as screenshots or paraphrase, and I could not source either to the original. Why it matters: The board said on 17 November that it does not intend to reinstate Huang. Public pressure from the White House and shareholders is now the live question on the sub, and the board has not answered it publicly as far as I found. What to watch: any board statement on Huang or a named successor; the 10-Q, which the CFO commentary says will be filed \"in the coming weeks\". Numbers: none verified. A 71-point post says a Methuselah Advisors letter to the board argues the board has destroyed \"over $1.4 trillion (~36%)\" in market value; that is the poster's summary of the letter, not read at source. Caveats: The Trump post is a screenshot in a 272-point thread ; the poster adds \"This is a negotiation I think\", which is a guess. A search found Al Jazeera reporting a different Truth Social post, with Trump praising Huang and suggesting another candidate, and a Motley Fool piece saying Trump \"wouldn't mind\" Huang returning, so the coverage I found does not agree on what he said. In the Bessent thread the quote is \"Well, Jensen is on the outside now\", said to be from Face the Nation. A commenter in another thread pastes the same exchange with a YouTube link. My search found Bessent's earlier Fox News interview (Al Jazeera, Axios) but no Face the Nation coverage. The Methuselah letter was found only through the poster's Yahoo link, which I did not open, and a search for it returned nothing. Read next: Al Jazeera on Bessent's call for an outside CEO Single source · the posts as described; Bessent's earlier outside-CEO call is Reported via Al Jazeera and Axios, and the Trump post and the Face the Nation remark are Unconfirmed",
+              "status": "single-source",
+              "status_html": "<p>Single source · the posts as described; Bessent's earlier outside-CEO call is Reported via Al Jazeera and Axios, and the Trump post and the Face the Nation remark are Unconfirmed</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "aljazeera.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Products and data center",
+          "category": "products",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Lambda and NVIDIA say Lambda runs more than 10,000 Blackwell Ultra GPUs on NVIDIA Photonics co-packaged optics switches, which they call the first large-scale production deployment.</strong>",
+              "html": "<p><strong>Lambda and NVIDIA say Lambda runs more than 10,000 Blackwell Ultra GPUs on NVIDIA Photonics co-packaged optics switches, which they call the first large-scale production deployment.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y2ctdq/\" target=\"_blank\" rel=\"noopener noreferrer\">34-point post</a> is titled &quot;It is FINALLY real&quot; and drew two replies. Per NVIDIA's blog, as found by search, the technology offers up to 5x better power efficiency and 15x higher reliability than pluggable optics; those are vendor claims with no independent benchmark found. The announcement is dated 16 November, before the last run.</p>",
+              "text": "Lambda and NVIDIA say Lambda runs more than 10,000 Blackwell Ultra GPUs on NVIDIA Photonics co-packaged optics switches, which they call the first large-scale production deployment. The 34-point post is titled \"It is FINALLY real\" and drew two replies. Per NVIDIA's blog, as found by search, the technology offers up to 5x better power efficiency and 15x higher reliability than pluggable optics; those are vendor claims with no independent benchmark found. The announcement is dated 16 November, before the last run. Reported · HPCwire and NVIDIA's blog , found by search; the original release was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · <a href=\"https://www.hpcwire.com/bigdatawire/this-just-in/lambda-announces-large-scale-cpo-deployment-of-nvidia-photonics-switches/\" target=\"_blank\" rel=\"noopener noreferrer\">HPCwire</a> and <a href=\"https://blogs.nvidia.com/?p=99949\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's blog</a>, found by search; the original release was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "hpcwire.com",
+                "blogs.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "China and export controls",
+          "category": "china",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A link post says the Treasury secretary said no further restrictions are needed on NVIDIA chip exports to China.</strong>",
+              "html": "<p><strong>A link post says the Treasury secretary said no further restrictions are needed on NVIDIA chip exports to China.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y20t34/\" target=\"_blank\" rel=\"noopener noreferrer\">37-point post</a> has no body or link. The comments are mostly anger at Bessent, and one says Chinese shell companies make the real market share higher than 20%, with no source. I did not find the underlying interview.</p>",
+              "text": "A link post says the Treasury secretary said no further restrictions are needed on NVIDIA chip exports to China. The 37-point post has no body or link. The comments are mostly anger at Bessent, and one says Chinese shell companies make the real market share higher than 20%, with no source. I did not find the underlying interview. Unconfirmed · the post's headline only; no source found",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · the post's headline only; no source found</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A link post says the New York Times reported that the US tracked Alice Huang's contacts with a Chinese spy agency during the NVIDIA affair.</strong>",
+              "html": "<p><strong>A link post says the New York Times reported that the US tracked Alice Huang's contacts with a Chinese spy agency during the NVIDIA affair.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y34393/\" target=\"_blank\" rel=\"noopener noreferrer\">13-point post</a> has 130 comments and no body, and the top replies call it a &quot;hit piece&quot;. Others say contact between a Chinese executive and her government proves nothing. I did not find this article. An earlier NYT report (29 October, via Boston Globe and others) said US officials believed she worked for China's Ministry of State Security; CNN reported on 12 November that intelligence officials called the label unproven, as logged in the tracker. These are allegations from anonymous sources and NVIDIA has not confirmed them.</p>",
+              "text": "A link post says the New York Times reported that the US tracked Alice Huang's contacts with a Chinese spy agency during the NVIDIA affair. The 13-point post has 130 comments and no body, and the top replies call it a \"hit piece\". Others say contact between a Chinese executive and her government proves nothing. I did not find this article. An earlier NYT report (29 October, via Boston Globe and others) said US officials believed she worked for China's Ministry of State Security; CNN reported on 12 November that intelligence officials called the label unproven, as logged in the tracker. These are allegations from anonymous sources and NVIDIA has not confirmed them. Unconfirmed · the new article was not found; the earlier reporting is Reported via the Boston Globe",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · the new article was not found; the earlier reporting is Reported via the <a href=\"https://www.bostonglobe.com/2026/10/29/nation/nvidia-chief-seen-target-chinese-spy-plot/\" target=\"_blank\" rel=\"noopener noreferrer\">Boston Globe</a></p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "bostonglobe.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Valuation and price action",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A 69-point post argues that the accounting fraud allegations against NVIDIA are &quot;total BS&quot;, and says the stock trades at a &quot;7,5 forward PE&quot;.</strong>",
+              "html": "<p><strong>A 69-point post argues that the accounting fraud allegations against NVIDIA are &quot;total BS&quot;, and says the stock trades at a &quot;7,5 forward PE&quot;.</strong> The poster's reasoning is that TSMC and ASML would not expand capacity if demand were not real, and that corporate AI users would pay 5-10x current prices. The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y24x2k/\" target=\"_blank\" rel=\"noopener noreferrer\">post</a> names no source for the forward multiple, the ASML expansion figures or the Microsoft job cut, and I did not check them. A 423-point post (&quot;This is the hill I'm willing to die on 2.0&quot;) cites a forward P/E of 8 on Friday, also unsourced.</p>",
+              "text": "A 69-point post argues that the accounting fraud allegations against NVIDIA are \"total BS\", and says the stock trades at a \"7,5 forward PE\". The poster's reasoning is that TSMC and ASML would not expand capacity if demand were not real, and that corporate AI users would pay 5-10x current prices. The post names no source for the forward multiple, the ASML expansion figures or the Microsoft job cut, and I did not check them. A 423-point post (\"This is the hill I'm willing to die on 2.0\") cites a forward P/E of 8 on Friday, also unsourced. Single source · figures as posted; not computed or checked here",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures as posted; not computed or checked here</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The sub reads the week as a political fight.</strong>",
+              "html": "<p><strong>The sub reads the week as a political fight.</strong> A 120-point link post says Huang's allies told him &quot;Let's fight&quot;. One commenter says the stock would jump on a reinstatement; another says that with state and federal subpoenas pending, bringing him back now would be risky for the board. A 4-point thread asks for a petition to fire the board. A 72-point thread and a 45-point thread blame Bessent or Rubio for the leaks, with no source. A poster who says he has no proof floats a theory that the scandal was timed for political ends; it appears twice (5 and 0 points), and I did not carry it further. Another thread says the board is wrong to rule out his return. The Korean semiconductor exports post, &quot;up 294% YoY&quot; for 1 to 20 November, is the poster's figure from a link I did not open.</p>",
+              "text": "The sub reads the week as a political fight. A 120-point link post says Huang's allies told him \"Let's fight\". One commenter says the stock would jump on a reinstatement; another says that with state and federal subpoenas pending, bringing him back now would be risky for the board. A 4-point thread asks for a petition to fire the board. A 72-point thread and a 45-point thread blame Bessent or Rubio for the leaks, with no source. A poster who says he has no proof floats a theory that the scandal was timed for political ends; it appears twice (5 and 0 points), and I did not carry it further. Another thread says the board is wrong to rule out his return. The Korean semiconductor exports post, \"up 294% YoY\" for 1 to 20 November, is the poster's figure from a link I did not open.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Two posts, 2 points and 1 point, say Huang was reinstated.</strong>",
+              "html": "<p><strong>Two posts, 2 points and 1 point, say Huang was reinstated.</strong> One adds &quot;Market manipulation? 😂&quot;. Neither links anything. A search for NVIDIA announcements since 17 November found no such news, and the 17 November results call had the board saying the opposite. I checked the Newsroom and filings only by search.</p>",
+              "text": "Two posts, 2 points and 1 point, say Huang was reinstated. One adds \"Market manipulation? 😂\". Neither links anything. A search for NVIDIA announcements since 17 November found no such news, and the 17 November results call had the board saying the opposite. I checked the Newsroom and filings only by search. Unconfirmed · searched for NVIDIA newsroom and 8-K coverage dated after 20 November; nothing found",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched for NVIDIA newsroom and 8-K coverage dated after 20 November; nothing found</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> NVDA_Stock (24 posts in the hot list; the AutoModerator daily thread skipped).",
+              "html": "<p><strong>Read:</strong> NVDA_Stock (24 posts in the hot list; the AutoModerator daily thread skipped). <strong>Sources checked:</strong> Direct fetches of NVIDIA SEC filings and the NVIDIA Newsroom failed: the curl requests needed approval and an unattended run cannot grant it. I used WebSearch for both instead. The investor events page was not loaded, only found by search.</p>",
+              "text": "Read: NVDA_Stock (24 posts in the hot list; the AutoModerator daily thread skipped). Sources checked: Direct fetches of NVIDIA SEC filings and the NVIDIA Newsroom failed: the curl requests needed approval and an unattended run cannot grant it. I used WebSearch for both instead. The investor events page was not loaded, only found by search.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none found since 20 November.",
+              "html": "<p><strong>Announced, not discussed:</strong> none found since 20 November. The 10-Q has not been filed according to coverage found by search (one outlet calculates its deadline as about 4 December; that is its own arithmetic).</p>",
+              "text": "Announced, not discussed: none found since 20 November. The 10-Q has not been filed according to coverage found by search (one outlet calculates its deadline as about 4 December; that is its own arithmetic). Unconfirmed · web search only, EDGAR not read",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · web search only, EDGAR not read</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> &quot;U-turn&quot; (two posts): one is a poster&#x27;s speculation comparing Bessent&#x27;s change of stance to Intel&#x27;s CEO episode in August 2025, the other…",
+              "html": "<p><strong>Flagged terms set aside:</strong> &quot;U-turn&quot; (two posts): one is a poster's speculation comparing Bessent's change of stance to Intel's CEO episode in August 2025, the other is a zero-comment link post on NVIDIA's quantum plans, not read.</p>",
+              "text": "Flagged terms set aside: \"U-turn\" (two posts): one is a poster's speculation comparing Bessent's change of stance to Intel's CEO episode in August 2025, the other is a zero-comment link post on NVIDIA's quantum plans, not read.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Hot lists cover about one day, and the last entry was 3 days ago, so the gap is within cadence.",
+              "html": "<p>Hot lists cover about one day, and the last entry was 3 days ago, so the gap is within cadence.</p>",
+              "text": "Hot lists cover about one day, and the last entry was 3 days ago, so the gap is within cadence.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-20",
       "title": "NVDA stock digest",
@@ -1250,11 +1441,11 @@
         },
         {
           "headline": "<strong>The permanent CEO search after Jensen Huang's resignation on 12 November 2026.</strong>",
-          "html": "<p><strong>The permanent CEO search after Jensen Huang's resignation on 12 November 2026.</strong> Huang stepped down as president, CEO and director with immediate effect. CFO Colette Kress is interim CEO and stays CFO, and Harvey C. Jones became the board's first chair. The board says it will consider internal and external candidates. It told CNBC, as quoted on the sub, that it has not chosen a search firm or &quot;formally engaged any potential candidates&quot;. Altimeter's Gerstner and Atreides' Baker have asked the board, in a reported letter, not to rush and to keep Huang's return &quot;on the table&quot;. A claim that the FT reported an approach to Arm's Rene Haas is unconfirmed. On 16 November a source told CNBC the board is not considering bringing Huang back, the same day President Trump said &quot;I would not mind seeing that&quot;, per CBS. A reinstatement petition reportedly has more than 180,000 signatures. On the 17 November earnings call, chair Harvey Jones said, as reported, that the board &quot;does not intend to reinstate Jensen as CEO&quot;, and that Heidrick &amp; Struggles is running the search. Huang posted the same day that he &quot;would be honoured&quot; to return. Bill Ackman says the board is failing its fiduciary duties. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. Watch for a named successor.</p>",
-          "text": "The permanent CEO search after Jensen Huang's resignation on 12 November 2026. Huang stepped down as president, CEO and director with immediate effect. CFO Colette Kress is interim CEO and stays CFO, and Harvey C. Jones became the board's first chair. The board says it will consider internal and external candidates. It told CNBC, as quoted on the sub, that it has not chosen a search firm or \"formally engaged any potential candidates\". Altimeter's Gerstner and Atreides' Baker have asked the board, in a reported letter, not to rush and to keep Huang's return \"on the table\". A claim that the FT reported an approach to Arm's Rene Haas is unconfirmed. On 16 November a source told CNBC the board is not considering bringing Huang back, the same day President Trump said \"I would not mind seeing that\", per CBS. A reinstatement petition reportedly has more than 180,000 signatures. On the 17 November earnings call, chair Harvey Jones said, as reported, that the board \"does not intend to reinstate Jensen as CEO\", and that Heidrick & Struggles is running the search. Huang posted the same day that he \"would be honoured\" to return. Bill Ackman says the board is failing its fiduciary duties. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. Watch for a named successor. Verified against the 8-K exhibit for the resignation and interim roles; the board's stance, the search firm, Huang's post and the proxy-access point are Reported via Al Jazeera , Fox Business and Finimize · 2026-11-20",
+          "html": "<p><strong>The permanent CEO search after Jensen Huang's resignation on 12 November 2026.</strong> Huang stepped down as president, CEO and director with immediate effect. CFO Colette Kress is interim CEO and stays CFO, and Harvey C. Jones became the board's first chair. The board says it will consider internal and external candidates. It told CNBC, as quoted on the sub, that it has not chosen a search firm or &quot;formally engaged any potential candidates&quot;. Altimeter's Gerstner and Atreides' Baker have asked the board, in a reported letter, not to rush and to keep Huang's return &quot;on the table&quot;. A claim that the FT reported an approach to Arm's Rene Haas is unconfirmed. On 16 November a source told CNBC the board is not considering bringing Huang back, the same day President Trump said &quot;I would not mind seeing that&quot;, per CBS. A reinstatement petition reportedly has more than 180,000 signatures. On the 17 November earnings call, chair Harvey Jones said, as reported, that the board &quot;does not intend to reinstate Jensen as CEO&quot;, and that Heidrick &amp; Struggles is running the search. Huang posted the same day that he &quot;would be honoured&quot; to return. Bill Ackman says the board is failing its fiduciary duties. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. As of 23 November, the sub's top post is a screenshot said to be a Trump post asking the board to rehire Huang, and a thread says Bessent softened his outside-CEO call; neither was sourced, and no board response was found.\nWatch for a named successor.</p>",
+          "text": "The permanent CEO search after Jensen Huang's resignation on 12 November 2026. Huang stepped down as president, CEO and director with immediate effect. CFO Colette Kress is interim CEO and stays CFO, and Harvey C. Jones became the board's first chair. The board says it will consider internal and external candidates. It told CNBC, as quoted on the sub, that it has not chosen a search firm or \"formally engaged any potential candidates\". Altimeter's Gerstner and Atreides' Baker have asked the board, in a reported letter, not to rush and to keep Huang's return \"on the table\". A claim that the FT reported an approach to Arm's Rene Haas is unconfirmed. On 16 November a source told CNBC the board is not considering bringing Huang back, the same day President Trump said \"I would not mind seeing that\", per CBS. A reinstatement petition reportedly has more than 180,000 signatures. On the 17 November earnings call, chair Harvey Jones said, as reported, that the board \"does not intend to reinstate Jensen as CEO\", and that Heidrick & Struggles is running the search. Huang posted the same day that he \"would be honoured\" to return. Bill Ackman says the board is failing its fiduciary duties. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. As of 23 November, the sub's top post is a screenshot said to be a Trump post asking the board to rehire Huang, and a thread says Bessent softened his outside-CEO call; neither was sourced, and no board response was found. Watch for a named successor. Verified against the 8-K exhibit for the resignation and interim roles; the board's stance, the search firm, Huang's post and the proxy-access point are Reported via Al Jazeera , Fox Business and Finimize · 2026-11-23",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K exhibit</a> for the resignation and interim roles; the board's stance, the search firm, Huang's post and the proxy-access point are Reported via <a href=\"https://www.aljazeera.com/economy/2026/11/18/nvidia-shoots-down-calls-for-jensen-huangs-return-amid-strong-earnings\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a>, <a href=\"https://www.foxbusiness.com/business-leaders/bill-ackman-blasts-nvidias-board-over-jensen-huangs-ouster-says-panicked\" target=\"_blank\" rel=\"noopener noreferrer\">Fox Business</a> and <a href=\"https://finimize.com/content/jensen-huang-still-has-a-say-in-nvidias-board-picks\" target=\"_blank\" rel=\"noopener noreferrer\">Finimize</a> · 2026-11-20</p>",
-          "updated": "2026-11-20",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K exhibit</a> for the resignation and interim roles; the board's stance, the search firm, Huang's post and the proxy-access point are Reported via <a href=\"https://www.aljazeera.com/economy/2026/11/18/nvidia-shoots-down-calls-for-jensen-huangs-return-amid-strong-earnings\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a>, <a href=\"https://www.foxbusiness.com/business-leaders/bill-ackman-blasts-nvidias-board-over-jensen-huangs-ouster-says-panicked\" target=\"_blank\" rel=\"noopener noreferrer\">Fox Business</a> and <a href=\"https://finimize.com/content/jensen-huang-still-has-a-say-in-nvidias-board-picks\" target=\"_blank\" rel=\"noopener noreferrer\">Finimize</a> · 2026-11-23</p>",
+          "updated": "2026-11-23",
           "sources": [
             "SEC filing",
             "aljazeera.com",
