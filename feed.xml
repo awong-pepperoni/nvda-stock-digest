@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/nvda-stock-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/nvda-stock-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/nvda-stock-digest/</id>
-  <updated>2026-11-23T00:00:00Z</updated>
+  <updated>2026-11-26T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>NVDA stock digest, 2026-11-26</title>
+    <link href="https://awong-pepperoni.github.io/nvda-stock-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:nvda_stock/2026-11-26</id>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;The sub's news changed since the last run: Jensen Huang is back as CEO, and the hot list is about what that means. The top posts are his all-hands speech, his remark that NVIDIA needs no succession plan, and a WSJ report that US officials found no evidence China directed Alice Huang to spy. The market was closed for Thanksgiving, so the daily thread is empty of news. Official sources were checked by search only, because direct fetches need approval an unattended run cannot give.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/nvda-stock-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>NVDA stock digest, 2026-11-23</title>
     <link href="https://awong-pepperoni.github.io/nvda-stock-digest/"/>
