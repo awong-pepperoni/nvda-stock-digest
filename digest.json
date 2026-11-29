@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-11-29",
   "meta": {
     "feed": "nvda_stock",
     "title": "NVDA Stock Digest",
@@ -22,6 +22,229 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-29",
+      "title": "NVDA stock digest",
+      "intro_html": "<p>This was a holiday-week run, and the sub is still processing Huang's reinstatement. The top post (317 points) relays a report that Marco Rubio is &quot;furious&quot; about it, and most of the rest is reaction or recycled stories. No new filing, deal or launch turned up since 26 November. No new story passes the Must know test on its own, so Must know is the dated week ahead, which rests on NVIDIA's own event pages and the pending 10-Q. Official sources were checked by search only, because direct fetches need approval an unattended run cannot give.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Huang's first public appearances since his reinstatement both fall on 1 December, and the delayed 10-Q is due within days of them.</strong>",
+              "html": "<p><strong>Huang's first public appearances since his reinstatement both fall on 1 December, and the delayed 10-Q is due within days of them.</strong> NVIDIA's event pages put his GTC Washington, D.C. keynote on 1 December, the same day as the company's UBS conference slot.</p>\n<ul>\n<li><strong>Why it matters:</strong> The 10-Q is the first filing since the reinstatement that has to describe the board's investigation, the California subpoena and the export-control exposure in the company's own words. The keynote is Huang's first scheduled public appearance as CEO since 23 November.</li>\n<li><strong>What to watch:</strong> the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT; the GTC D.C. keynote on 1 December at 2:00 p.m. ET (workshops 30 November, conference 1 to 3 December); House Democrats' 1 December deadline for Lutnick's answers on Megaspeed; the 10-Q, which one outlet calculates is due by 4 December (its arithmetic, not a company date).</li>\n<li><strong>Numbers:</strong> none beyond the dates above.</li>\n<li><strong>Caveats:</strong> The GTC dates and keynote time come from search results for nvidia.com's GTC D.C. pages, which I did not open. One third-party calendar lists different October dates and says no D.C. edition was announced. In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y7qqqm/\" target=\"_blank\" rel=\"noopener noreferrer\">21-point GTC thread</a>, one commenter expects &quot;a rehash of the last few GTC's&quot; and notes the main GTC is in San Jose in March 2027. Another says Huang will be testifying to Congress; no source or date is given for that.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.nvidia.com/en-us/gtc/dc/\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA GTC Washington, D.C.</a></li>\n</ul>",
+              "text": "Huang's first public appearances since his reinstatement both fall on 1 December, and the delayed 10-Q is due within days of them. NVIDIA's event pages put his GTC Washington, D.C. keynote on 1 December, the same day as the company's UBS conference slot. Why it matters: The 10-Q is the first filing since the reinstatement that has to describe the board's investigation, the California subpoena and the export-control exposure in the company's own words. The keynote is Huang's first scheduled public appearance as CEO since 23 November. What to watch: the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT; the GTC D.C. keynote on 1 December at 2:00 p.m. ET (workshops 30 November, conference 1 to 3 December); House Democrats' 1 December deadline for Lutnick's answers on Megaspeed; the 10-Q, which one outlet calculates is due by 4 December (its arithmetic, not a company date). Numbers: none beyond the dates above. Caveats: The GTC dates and keynote time come from search results for nvidia.com's GTC D.C. pages, which I did not open. One third-party calendar lists different October dates and says no D.C. edition was announced. In the 21-point GTC thread , one commenter expects \"a rehash of the last few GTC's\" and notes the main GTC is in San Jose in March 2027. Another says Huang will be testifying to Congress; no source or date is given for that. Read next: NVIDIA GTC Washington, D.C. Reported · the UBS slot is Verified against NVIDIA's event release (tracker, 2026-11-20); the GTC dates come from search results for NVIDIA's pages; the 10-Q deadline comes from FourWeekMBA",
+              "status": "reported",
+              "status_html": "<p>Reported · the UBS slot is <strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's event release</a> (tracker, 2026-11-20); the GTC dates come from search results for NVIDIA's pages; the 10-Q deadline comes from <a href=\"https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/\" target=\"_blank\" rel=\"noopener noreferrer\">FourWeekMBA</a></p>",
+              "updated": "2026-11-20",
+              "sources": [
+                "r/NVDA_Stock",
+                "nvidia.com",
+                "nvidianews.nvidia.com",
+                "fourweekmba.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A post links a report that Marco Rubio is &quot;furious&quot; that Huang was reinstated despite his warning to Trump about security risks.</strong>",
+              "html": "<p><strong>A post links a report that Marco Rubio is &quot;furious&quot; that Huang was reinstated despite his warning to Trump about security risks.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y6uyf1/\" target=\"_blank\" rel=\"noopener noreferrer\">317-point link post</a> is the top post of the run. Its 135 comments are almost all insults aimed at Rubio, plus unsourced claims about who is paying him. One commenter links an archived article saying Rubio &quot;used dubious CIA report to pressure&quot; Huang to resign. A search found secondary coverage of a Washington Post report that Rubio's memo to Trump, which restated a CIA report in harsher terms, helped bring Huang down, and that Rubio declined to discuss it. I found no report of him being &quot;furious&quot;.</p>",
+              "text": "A post links a report that Marco Rubio is \"furious\" that Huang was reinstated despite his warning to Trump about security risks. The 317-point link post is the top post of the run. Its 135 comments are almost all insults aimed at Rubio, plus unsourced claims about who is paying him. One commenter links an archived article saying Rubio \"used dubious CIA report to pressure\" Huang to resign. A search found secondary coverage of a Washington Post report that Rubio's memo to Trump, which restated a CIA report in harsher terms, helped bring Huang down, and that Rubio declined to discuss it. I found no report of him being \"furious\". Unconfirmed for the \"furious\" report · the Washington Post memo story is Reported via Let's Data Science ; the Post article was not read",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed for the &quot;furious&quot; report · the Washington Post memo story is Reported via <a href=\"https://letsdatascience.com/news/washington-post-reports-rubios-intervention-helped-topple-je-b446e142\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; the Post article was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "letsdatascience.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A post says the board was already asking about reinstating Huang the week before it did, and commenters say that contradicts the earnings call.</strong>",
+              "html": "<p><strong>A post says the board was already asking about reinstating Huang the week before it did, and commenters say that contradicts the earnings call.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y5goqw/\" target=\"_blank\" rel=\"noopener noreferrer\">52-point thread</a>, commenters argue that the board &quot;straight up lied&quot; on the 17 November call. Others reply that a board never signals a return until it is certain. One commenter says the post's tweet cites a CBS piece on Huang's security clearance that &quot;never mentions&quot; the board considering a return. A search did not find the CBS article.</p>",
+              "text": "A post says the board was already asking about reinstating Huang the week before it did, and commenters say that contradicts the earnings call. In the 52-point thread , commenters argue that the board \"straight up lied\" on the 17 November call. Others reply that a board never signals a return until it is certain. One commenter says the post's tweet cites a CBS piece on Huang's security clearance that \"never mentions\" the board considering a return. A search did not find the CBS article. Unconfirmed · the tweet is unsourced, and the CBS article was not found",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · the tweet is unsourced, and the CBS article was not found</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Products and data center",
+          "category": "products",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>&quot;Leopold of SALP&quot; is said to predict H100 rental going to $100 an hour, and the sub rejects it.</strong>",
+              "html": "<p><strong>&quot;Leopold of SALP&quot; is said to predict H100 rental going to $100 an hour, and the sub rejects it.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y7rkrh/\" target=\"_blank\" rel=\"noopener noreferrer\">68-comment thread</a>, commenters mock the claim that an H100 has &quot;roughly the processing power of a human brain&quot;. One says Sharon AI called a B300 deal at &quot;a bit over $4 per GPU hour&quot; a record on its last earnings call. Others say the same person has called for NVIDIA to go to zero because AI labs will design their own chips. The poster gives no link I could open, and I did not check the Sharon AI figure.</p>",
+              "text": "\"Leopold of SALP\" is said to predict H100 rental going to $100 an hour, and the sub rejects it. In the 68-comment thread , commenters mock the claim that an H100 has \"roughly the processing power of a human brain\". One says Sharon AI called a B300 deal at \"a bit over $4 per GPU hour\" a record on its last earnings call. Others say the same person has called for NVIDIA to go to zero because AI labs will design their own chips. The poster gives no link I could open, and I did not check the Sharon AI figure. Single source · the claim as posted; the rebuttal figure is a commenter's",
+              "status": "single-source",
+              "status_html": "<p>Single source · the claim as posted; the rebuttal figure is a commenter's</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A rental-price chart post shows older GPUs falling, and commenters question its data.</strong>",
+              "html": "<p><strong>A rental-price chart post shows older GPUs falling, and commenters question its data.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y5nki7/\" target=\"_blank\" rel=\"noopener noreferrer\">34-point post</a>, one commenter says Blackwell rose &quot;another 75 cents in the 24h&quot; after the chart was pulled. Another asks what share of rentals the dataset covers, and says that without it the data is &quot;useless for either a bull or bear case&quot;. The CoreWeave 30% to 50% thread covered last run is still on hot, with no new sourcing.</p>",
+              "text": "A rental-price chart post shows older GPUs falling, and commenters question its data. In the 34-point post , one commenter says Blackwell rose \"another 75 cents in the 24h\" after the chart was pulled. Another asks what share of rentals the dataset covers, and says that without it the data is \"useless for either a bull or bear case\". The CoreWeave 30% to 50% thread covered last run is still on hot, with no new sourcing. Single source · the chart's source is not named in the post",
+              "status": "single-source",
+              "status_html": "<p>Single source · the chart's source is not named in the post</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>An FT headline says Texas lifted a freeze on more than 1,800 data center projects before Gina Hinojosa takes office in January.</strong>",
+              "html": "<p><strong>An FT headline says Texas lifted a freeze on more than 1,800 data center projects before Gina Hinojosa takes office in January.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y6stfx/\" target=\"_blank\" rel=\"noopener noreferrer\">44-point link post</a> has two political replies. A search found Texas Tribune and DCD reporting that state environmental regulators resumed data center permit reviews on 17 November, ending a pause Governor Abbott ordered after his August grid audit. One report says Abbott lost re-election. I did not find the FT piece or the 1,800 figure.</p>",
+              "text": "An FT headline says Texas lifted a freeze on more than 1,800 data center projects before Gina Hinojosa takes office in January. The 44-point link post has two political replies. A search found Texas Tribune and DCD reporting that state environmental regulators resumed data center permit reviews on 17 November, ending a pause Governor Abbott ordered after his August grid audit. One report says Abbott lost re-election. I did not find the FT piece or the 1,800 figure. Reported · the permit restart via the Texas Tribune ; the FT article and its project count are unconfirmed",
+              "status": "reported",
+              "status_html": "<p>Reported · the permit restart via <a href=\"https://www.texastribune.org/2026/11/17/tceq-environmental-data-center-permits-resume/\" target=\"_blank\" rel=\"noopener noreferrer\">the Texas Tribune</a>; the FT article and its project count are unconfirmed</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "texastribune.org"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "China and export controls",
+          "category": "china",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A Bloomberg story says Blackwell chips turned up at a China site tied to Alice Huang, and commenters say it is two weeks old.</strong>",
+              "html": "<p><strong>A Bloomberg story says Blackwell chips turned up at a China site tied to Alice Huang, and commenters say it is two weeks old.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y6s2cf/\" target=\"_blank\" rel=\"noopener noreferrer\">93-comment thread</a>, the top reply links a Bloomberg article dated 13 November and calls the repost &quot;recycling&quot; to &quot;keep the fud going&quot;. Another commenter quotes Bloomberg as finding &quot;no evidence that Megaspeed itself diverted the hardware&quot; and says the company denies wrongdoing. Several argue that third-party smuggling is a legal matter for the buyers, not for NVIDIA. A search found a secondary summary of the 13 November report saying a company founded by Alice Huang procured smuggled chips installed at a Shanghai data center linked to Megaspeed.</p>",
+              "text": "A Bloomberg story says Blackwell chips turned up at a China site tied to Alice Huang, and commenters say it is two weeks old. In the 93-comment thread , the top reply links a Bloomberg article dated 13 November and calls the repost \"recycling\" to \"keep the fud going\". Another commenter quotes Bloomberg as finding \"no evidence that Megaspeed itself diverted the hardware\" and says the company denies wrongdoing. Several argue that third-party smuggling is a legal matter for the buyers, not for NVIDIA. A search found a secondary summary of the 13 November report saying a company founded by Alice Huang procured smuggled chips installed at a Shanghai data center linked to Megaspeed. Reported · Bloomberg via Let's Data Science ; the Bloomberg article was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · Bloomberg via <a href=\"https://letsdatascience.com/news/banned-nvidia-chips-reportedly-installed-at-shanghai-data-ce-f12a07b6\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>; the Bloomberg article was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "letsdatascience.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>An FT article, pasted into the comments, says Chinese state-linked media expect NVIDIA to stay cautious on China exports after the reinstatement.</strong>",
+              "html": "<p><strong>An FT article, pasted into the comments, says Chinese state-linked media expect NVIDIA to stay cautious on China exports after the reinstatement.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y6jve8/\" target=\"_blank\" rel=\"noopener noreferrer\">71-point &quot;Jensanity&quot; post</a> is mostly about Huang's popularity in Taiwan and China. In the pasted text, Yicai is quoted as saying &quot;neither Nvidia nor Huang himself is likely to return to their previous stance on exports to China&quot;, and TMT Post says Trump's role &quot;raised the political sensitivity&quot; of NVIDIA's China business. The text also mentions an FT piece on a &quot;war room&quot; that lobbied Trump to bring Huang back; I did not read it.</p>",
+              "text": "An FT article, pasted into the comments, says Chinese state-linked media expect NVIDIA to stay cautious on China exports after the reinstatement. The 71-point \"Jensanity\" post is mostly about Huang's popularity in Taiwan and China. In the pasted text, Yicai is quoted as saying \"neither Nvidia nor Huang himself is likely to return to their previous stance on exports to China\", and TMT Post says Trump's role \"raised the political sensitivity\" of NVIDIA's China business. The text also mentions an FT piece on a \"war room\" that lobbied Trump to bring Huang back; I did not read it. Single source · the FT text as pasted by a commenter; not checked against the FT",
+              "status": "single-source",
+              "status_html": "<p>Single source · the FT text as pasted by a commenter; not checked against the FT</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Valuation and price action",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A weekend-thread comment says NVDA ended the week near 18× trailing earnings, down from roughly 38× in September.</strong>",
+              "html": "<p><strong>A weekend-thread comment says NVDA ended the week near 18× trailing earnings, down from roughly 38× in September.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y7dm3g/\" target=\"_blank\" rel=\"noopener noreferrer\">weekend thread</a> comment adds that the price sits below its 50-, 150- and 200-day moving averages, which it puts at $202 to $209. A separate <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y73dvs/\" target=\"_blank\" rel=\"noopener noreferrer\">0-point post comparing NVIDIA to Cisco in 2000</a> puts the forward multiple at &quot;approximately 10–11x&quot;, where last run's posts said 7.5 and 8. Another weekend comment asks whether the 30 November short-interest data will show a spike. None of these figures has a source.</p>",
+              "text": "A weekend-thread comment says NVDA ended the week near 18× trailing earnings, down from roughly 38× in September. The weekend thread comment adds that the price sits below its 50-, 150- and 200-day moving averages, which it puts at $202 to $209. A separate 0-point post comparing NVIDIA to Cisco in 2000 puts the forward multiple at \"approximately 10–11x\", where last run's posts said 7.5 and 8. Another weekend comment asks whether the 30 November short-interest data will show a spike. None of these figures has a source. Single source · figures as posted; not computed or checked here",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures as posted; not computed or checked here</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "The sub reads the week&#x27;s negative stories as a coordinated campaign: recycled articles, Rubio, and short sellers.",
+              "html": "<p>The sub reads the week's negative stories as a coordinated campaign: recycled articles, Rubio, and short sellers. Several of last run's posts are still on hot with no new information: Bonta's &quot;good corporate citizen&quot; remark, S&amp;P's reported CreditWatch, the WSJ no-evidence report, the tariff-exemption PDF, the government-stake question, the Daily Mail and Reuters chip-buyer headlines, and the all-hands transcript. The Thanksgiving recap post, which commenters call &quot;AI slop&quot;, and the Denny's post are skipped.</p>",
+              "text": "The sub reads the week's negative stories as a coordinated campaign: recycled articles, Rubio, and short sellers. Several of last run's posts are still on hot with no new information: Bonta's \"good corporate citizen\" remark, S&P's reported CreditWatch, the WSJ no-evidence report, the tariff-exemption PDF, the government-stake question, the Daily Mail and Reuters chip-buyer headlines, and the all-hands transcript. The Thanksgiving recap post, which commenters call \"AI slop\", and the Denny's post are skipped.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> NVDA_Stock (22 posts in the hot list; the AutoModerator Thanksgiving and Black Friday threads skipped, the weekend thread read).",
+              "html": "<p><strong>Read:</strong> NVDA_Stock (22 posts in the hot list; the AutoModerator Thanksgiving and Black Friday threads skipped, the weekend thread read). <strong>Sources checked:</strong> NVIDIA SEC filings, the Newsroom and investor events by WebSearch only. A direct EDGAR fetch was attempted and needed approval that an unattended run cannot grant.</p>",
+              "text": "Read: NVDA_Stock (22 posts in the hot list; the AutoModerator Thanksgiving and Black Friday threads skipped, the weekend thread read). Sources checked: NVIDIA SEC filings, the Newsroom and investor events by WebSearch only. A direct EDGAR fetch was attempted and needed approval that an unattended run cannot grant.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none found since 26 November.",
+              "html": "<p><strong>Announced, not discussed:</strong> none found since 26 November. Search shows no 10-Q filed yet, and no Newsroom release dated 26 to 29 November.</p>",
+              "text": "Announced, not discussed: none found since 26 November. Search shows no 10-Q filed yet, and no Newsroom release dated 26 to 29 November. Unconfirmed · web search only, EDGAR and the Newsroom not read",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · web search only, EDGAR and the Newsroom not read</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none flagged by the scan.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none flagged by the scan.</p>",
+              "text": "Flagged terms set aside: none flagged by the scan.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "title": "NVDA stock digest",
@@ -1710,13 +1933,15 @@
       "items": [
         {
           "headline": "<strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong>",
-          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. NVIDIA presents at the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT.</p>",
-          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". NVIDIA presents at the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT. Verified against the results release and the event release · 2026-11-20",
+          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. NVIDIA presents at the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT. Huang gives the GTC Washington, D.C. keynote the same day at 2:00 p.m. ET, per search results for NVIDIA's event pages. As of 29 November, search shows no 10-Q filed; FourWeekMBA calculates the SEC deadline as 4 December.</p>",
+          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". NVIDIA presents at the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT. Huang gives the GTC Washington, D.C. keynote the same day at 2:00 p.m. ET, per search results for NVIDIA's event pages. As of 29 November, search shows no 10-Q filed; FourWeekMBA calculates the SEC deadline as 4 December. Verified against the results release and the event release ; the GTC keynote is Reported via search results for NVIDIA's GTC D.C. page ; the 10-Q deadline is FourWeekMBA 's arithmetic · 2026-11-29",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a> and <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322\" target=\"_blank\" rel=\"noopener noreferrer\">the event release</a> · 2026-11-20</p>",
-          "updated": "2026-11-20",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a> and <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322\" target=\"_blank\" rel=\"noopener noreferrer\">the event release</a>; the GTC keynote is Reported via search results for <a href=\"https://www.nvidia.com/en-us/gtc/dc/\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's GTC D.C. page</a>; the 10-Q deadline is <a href=\"https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/\" target=\"_blank\" rel=\"noopener noreferrer\">FourWeekMBA</a>'s arithmetic · 2026-11-29</p>",
+          "updated": "2026-11-29",
           "sources": [
-            "nvidianews.nvidia.com"
+            "nvidianews.nvidia.com",
+            "nvidia.com",
+            "fourweekmba.com"
           ],
           "due": "2026-12-01",
           "due_label": "UBS conference appearance"
@@ -1798,14 +2023,15 @@
         },
         {
           "headline": "<strong>The Information reports that Alice Huang's network moved at least $7.5 billion of NVIDIA chips, about 240,000 H100, H200 and some A100 units, to Chinese firms, through Shanghai Century Litong, which became an NVIDIA &quot;preferred cloud partner&quot; in 2023.</strong>",
-          "html": "<p><strong>The Information reports that Alice Huang's network moved at least $7.5 billion of NVIDIA chips, about 240,000 H100, H200 and some A100 units, to Chinese firms, through Shanghai Century Litong, which became an NVIDIA &quot;preferred cloud partner&quot; in 2023.</strong> The report cites two people who know her and corporate records. NVIDIA had not responded as of Reuters' 10 November report. Separately, CNN reported on 12 November that US intelligence is not sure she was a spy: ODNI officials call the label &quot;over-torqued&quot;, the CIA is &quot;not yet convinced&quot;, and the Attorney General says the Justice Department has reached no conclusion. Watch for an NVIDIA response, and whether the board inquiry or the 18 November briefing addresses it.</p>",
-          "text": "The Information reports that Alice Huang's network moved at least $7.5 billion of NVIDIA chips, about 240,000 H100, H200 and some A100 units, to Chinese firms, through Shanghai Century Litong, which became an NVIDIA \"preferred cloud partner\" in 2023. The report cites two people who know her and corporate records. NVIDIA had not responded as of Reuters' 10 November report. Separately, CNN reported on 12 November that US intelligence is not sure she was a spy: ODNI officials call the label \"over-torqued\", the CIA is \"not yet convinced\", and the Attorney General says the Justice Department has reached no conclusion. Watch for an NVIDIA response, and whether the board inquiry or the 18 November briefing addresses it. Reported · The Information via Reuters on Investing.com ; CNN · 2026-11-14",
+          "html": "<p><strong>The Information reports that Alice Huang's network moved at least $7.5 billion of NVIDIA chips, about 240,000 H100, H200 and some A100 units, to Chinese firms, through Shanghai Century Litong, which became an NVIDIA &quot;preferred cloud partner&quot; in 2023.</strong> The report cites two people who know her and corporate records. NVIDIA had not responded as of Reuters' 10 November report. Separately, CNN reported on 12 November that US intelligence is not sure she was a spy: ODNI officials call the label &quot;over-torqued&quot;, the CIA is &quot;not yet convinced&quot;, and the Attorney General says the Justice Department has reached no conclusion. Watch for an NVIDIA response, and whether the board inquiry or the 18 November briefing addresses it. Bloomberg reported on 13 November, as summarised secondhand, that a company founded by Alice Huang procured smuggled chips installed at a Shanghai data center linked to Megaspeed; a commenter quotes it as finding &quot;no evidence that Megaspeed itself diverted the hardware&quot;. A WSJ report relayed by Reuters says US officials found no evidence China directed her to spy (sub post, 26 November).</p>",
+          "text": "The Information reports that Alice Huang's network moved at least $7.5 billion of NVIDIA chips, about 240,000 H100, H200 and some A100 units, to Chinese firms, through Shanghai Century Litong, which became an NVIDIA \"preferred cloud partner\" in 2023. The report cites two people who know her and corporate records. NVIDIA had not responded as of Reuters' 10 November report. Separately, CNN reported on 12 November that US intelligence is not sure she was a spy: ODNI officials call the label \"over-torqued\", the CIA is \"not yet convinced\", and the Attorney General says the Justice Department has reached no conclusion. Watch for an NVIDIA response, and whether the board inquiry or the 18 November briefing addresses it. Bloomberg reported on 13 November, as summarised secondhand, that a company founded by Alice Huang procured smuggled chips installed at a Shanghai data center linked to Megaspeed; a commenter quotes it as finding \"no evidence that Megaspeed itself diverted the hardware\". A WSJ report relayed by Reuters says US officials found no evidence China directed her to spy (sub post, 26 November). Reported · The Information via Reuters on Investing.com ; CNN ; Bloomberg via Let's Data Science , not read at source · 2026-11-29",
           "status": "reported",
-          "status_html": "<p>Reported · The Information via <a href=\"https://www.investing.com/news/stock-market-news/nvidia-ceos-affair-with-alleged-spy-aided-75-billion-in-china-chip-shipments-information-reports-5014827\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters on Investing.com</a>; <a href=\"https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia\" target=\"_blank\" rel=\"noopener noreferrer\">CNN</a> · 2026-11-14</p>",
-          "updated": "2026-11-14",
+          "status_html": "<p>Reported · The Information via <a href=\"https://www.investing.com/news/stock-market-news/nvidia-ceos-affair-with-alleged-spy-aided-75-billion-in-china-chip-shipments-information-reports-5014827\" target=\"_blank\" rel=\"noopener noreferrer\">Reuters on Investing.com</a>; <a href=\"https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia\" target=\"_blank\" rel=\"noopener noreferrer\">CNN</a>; Bloomberg via <a href=\"https://letsdatascience.com/news/banned-nvidia-chips-reportedly-installed-at-shanghai-data-ce-f12a07b6\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a>, not read at source · 2026-11-29</p>",
+          "updated": "2026-11-29",
           "sources": [
             "Investing.com",
-            "cnn.com"
+            "cnn.com",
+            "letsdatascience.com"
           ],
           "due": null,
           "due_label": null
