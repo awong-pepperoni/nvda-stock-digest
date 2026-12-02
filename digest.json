@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-02",
   "meta": {
     "feed": "nvda_stock",
     "title": "NVDA Stock Digest",
@@ -22,6 +22,265 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-02",
+      "title": "NVDA stock digest",
+      "intro_html": "<p>The sub spent this run on Jensen Huang's closed-door House interview on 1 December and on NVIDIA's GTC Washington, D.C. announcements the same day. Two things changed since 29 November. Lawmakers say Huang conceded under oath that chips were diverted to China, and NVIDIA announced an orbital Vera Rubin system built with SpaceX. A report that Trump is &quot;serious&quot; about a government stake moved the stock premarket. The 10-Q had still not been filed when EDGAR was read. Unlike recent runs, this one read the NVIDIA Newsroom and EDGAR directly.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Lawmakers say Huang conceded under oath on 1 December that chips had been diverted to China, while his prepared statement says NVIDIA broke no export laws.</strong>",
+              "html": "<p><strong>Lawmakers say Huang conceded under oath on 1 December that chips had been diverted to China, while his prepared statement says NVIDIA broke no export laws.</strong> The closed-door interview with three House committees ran about 12 hours, and the sub's most-commented post of the run (353 comments) is about it.</p>\n<ul>\n<li><strong>Why it matters:</strong> This is Huang's first sworn account since the Alice Huang and Megaspeed reports. The sub reads the admission as trivial, but Foreign Affairs Chair Brian Mast accused him of &quot;willful blindness&quot;, per CNBC. The 10-Q and the reported Justice Department criminal investigation of Megaspeed both turn on what NVIDIA knew.</li>\n<li><strong>What to watch:</strong> NVIDIA general counsel Tim Teter's closed-door House appearance on 2 December; a public Senate Banking hearing that Chairman Tim Scott requested for 3 December, whose date reports say is not final; the 10-Q.</li>\n<li><strong>Numbers:</strong> none beyond the dates.</li>\n<li><strong>Caveats:</strong> Meeks gave two accounts. His written statement says Huang agreed some NVIDIA chips were diverted, but he told reporters Huang did not say the chips were NVIDIA's, per <a href=\"https://aistockwire.com/blog/jensen-huang-chips-diverted-china-meeks-nvidia-nvda-december-2026\" target=\"_blank\" rel=\"noopener noreferrer\">an aggregator comparing them</a>. A commenter in the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yaoxl1/\" target=\"_blank\" rel=\"noopener noreferrer\">118-point thread</a> links Economic Times saying the same: Huang called diversion &quot;a complex problem&quot; but did not say NVIDIA's chips were diverted. A daily-thread comment pastes his prepared statement, which says NVIDIA &quot;has complied with all applicable export control and national security laws&quot;, that &quot;Megaspeed did not divert chips to China, to the best of my knowledge&quot;, and that he &quot;never received what is known as a defensive intelligence briefing&quot; about Alice Huang. The Hill's PDF copy of the statement could not be read as text, so those quotes are the commenter's. Meeks also alleges a White House request for a ballroom donation before the H200 decision; NVIDIA and the White House had not responded, per the search summary. A daily-thread comment says Bloomberg reports prosecutors treat NVIDIA &quot;as a witness, not a target&quot;; I did not find that Bloomberg report.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC: lawmakers say Huang admitted chips were diverted</a></li>\n</ul>",
+              "text": "Lawmakers say Huang conceded under oath on 1 December that chips had been diverted to China, while his prepared statement says NVIDIA broke no export laws. The closed-door interview with three House committees ran about 12 hours, and the sub's most-commented post of the run (353 comments) is about it. Why it matters: This is Huang's first sworn account since the Alice Huang and Megaspeed reports. The sub reads the admission as trivial, but Foreign Affairs Chair Brian Mast accused him of \"willful blindness\", per CNBC. The 10-Q and the reported Justice Department criminal investigation of Megaspeed both turn on what NVIDIA knew. What to watch: NVIDIA general counsel Tim Teter's closed-door House appearance on 2 December; a public Senate Banking hearing that Chairman Tim Scott requested for 3 December, whose date reports say is not final; the 10-Q. Numbers: none beyond the dates. Caveats: Meeks gave two accounts. His written statement says Huang agreed some NVIDIA chips were diverted, but he told reporters Huang did not say the chips were NVIDIA's, per an aggregator comparing them . A commenter in the 118-point thread links Economic Times saying the same: Huang called diversion \"a complex problem\" but did not say NVIDIA's chips were diverted. A daily-thread comment pastes his prepared statement, which says NVIDIA \"has complied with all applicable export control and national security laws\", that \"Megaspeed did not divert chips to China, to the best of my knowledge\", and that he \"never received what is known as a defensive intelligence briefing\" about Alice Huang. The Hill's PDF copy of the statement could not be read as text, so those quotes are the commenter's. Meeks also alleges a White House request for a ballroom donation before the H200 decision; NVIDIA and the White House had not responded, per the search summary. A daily-thread comment says Bloomberg reports prosecutors treat NVIDIA \"as a witness, not a target\"; I did not find that Bloomberg report. Read next: CNBC: lawmakers say Huang admitted chips were diverted Reported · CNBC and The Tribune via search; the interview is closed, so no transcript exists to check",
+              "status": "reported",
+              "status_html": "<p>Reported · <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.tribuneindia.com/news/capitol-hill/us-ranking-member-gregory-meeks-says-huang-admitted-chip-diversion-to-china-under-oath-flags-white-house-intervention\" target=\"_blank\" rel=\"noopener noreferrer\">The Tribune</a> via search; the interview is closed, so no transcript exists to check</p>",
+              "updated": null,
+              "sources": [
+                "aistockwire.com",
+                "r/NVDA_Stock",
+                "CNBC",
+                "tribuneindia.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>NVIDIA announced Kyber Galaxy, a Vera Rubin NVL72 system redesigned with SpaceX for orbit, launching in 2027.</strong>",
+              "html": "<p><strong>NVIDIA announced Kyber Galaxy, a Vera Rubin NVL72 system redesigned with SpaceX for orbit, launching in 2027.</strong> It is the sub's top-scoring post of the run (140 points), and it is announced, not shipping.</p>\n<ul>\n<li><strong>Why it matters:</strong> It puts NVIDIA's current flagship rack in SpaceX's orbital data-center plans, which the August release tied to SpaceXAI's Starmind satellite.</li>\n<li><strong>What to watch:</strong> a launch date; NVIDIA's blog says only &quot;launching in 2027&quot;.</li>\n<li><strong>Numbers:</strong> as stated by NVIDIA, Kyber Galaxy &quot;connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs&quot; and is &quot;one-third the size&quot; of the ground equivalent; the satellites are &quot;100% solar powered&quot;. The top comment says the deal covers 1,000,000 satellites, 175 GW and &quot;$9.1 trillion&quot; for NVIDIA. That is a commenter's arithmetic, and the release gives no satellite count or dollar value.</li>\n<li><strong>Caveats:</strong> The release says the system is &quot;to be integrated&quot; with SpaceX satellites. In a separate <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yadl8f/\" target=\"_blank\" rel=\"noopener noreferrer\">66-point thread</a>, commenters ask whether cooling in vacuum is solvable at scale; one answers that it is. Others mock the idea.</li>\n<li><strong>Read next:</strong> <a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's release</a></li>\n</ul>",
+              "text": "NVIDIA announced Kyber Galaxy, a Vera Rubin NVL72 system redesigned with SpaceX for orbit, launching in 2027. It is the sub's top-scoring post of the run (140 points), and it is announced, not shipping. Why it matters: It puts NVIDIA's current flagship rack in SpaceX's orbital data-center plans, which the August release tied to SpaceXAI's Starmind satellite. What to watch: a launch date; NVIDIA's blog says only \"launching in 2027\". Numbers: as stated by NVIDIA, Kyber Galaxy \"connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs\" and is \"one-third the size\" of the ground equivalent; the satellites are \"100% solar powered\". The top comment says the deal covers 1,000,000 satellites, 175 GW and \"$9.1 trillion\" for NVIDIA. That is a commenter's arithmetic, and the release gives no satellite count or dollar value. Caveats: The release says the system is \"to be integrated\" with SpaceX satellites. In a separate 66-point thread , commenters ask whether cooling in vacuum is solvable at scale; one answers that it is. Others mock the idea. Read next: NVIDIA's release Verified against the NVIDIA Newsroom and Ian Buck's GTC D.C. blog · the 2027 date is from the blog",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the NVIDIA Newsroom and <a href=\"https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Ian Buck's GTC D.C. blog</a> · the 2027 date is from the blog</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "nvidianews.nvidia.com",
+                "blogs.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The 10-Q was still not on EDGAR, and Kress said at UBS that the company needed &quot;more diligence&quot; on risk disclosures.</strong>",
+              "html": "<p><strong>The 10-Q was still not on EDGAR, and Kress said at UBS that the company needed &quot;more diligence&quot; on risk disclosures.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ya9gbn/\" target=\"_blank\" rel=\"noopener noreferrer\">37-comment thread</a>, one commenter quotes her saying it is &quot;well into completing it&quot; and that NVIDIA &quot;needed to work through a little bit more of our risks&quot;. They put the deadline at 4 December, with a five-day extension available to 9 December. Others expect it this week; one expects a miss and a drop. CFO Dive reports that she declined to discuss a reported SEC investigation and said NVIDIA would cooperate.</p>",
+              "text": "The 10-Q was still not on EDGAR, and Kress said at UBS that the company needed \"more diligence\" on risk disclosures. In the 37-comment thread , one commenter quotes her saying it is \"well into completing it\" and that NVIDIA \"needed to work through a little bit more of our risks\". They put the deadline at 4 December, with a five-day extension available to 9 December. Others expect it this week; one expects a miss and a drop. CFO Dive reports that she declined to discuss a reported SEC investigation and said NVIDIA would cooperate. Verified that no 10-Q for the quarter ended 25 October appears on EDGAR (latest filings: an 8-K and a Form 4 on 23 November); Kress's remarks are Reported via CFO Dive",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> that no 10-Q for the quarter ended 25 October appears on <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001045810&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR</a> (latest filings: an 8-K and a Form 4 on 23 November); Kress's remarks are Reported via <a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener noreferrer\">CFO Dive</a></p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "SEC filing",
+                "cfodive.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Kress said at UBS there is &quot;really no data showing AI capex will peak&quot;, and a Fox Business headline says growth plans are &quot;completely still intact&quot;.</strong>",
+              "html": "<p><strong>Kress said at UBS there is &quot;really no data showing AI capex will peak&quot;, and a Fox Business headline says growth plans are &quot;completely still intact&quot;.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yaasgg/\" target=\"_blank\" rel=\"noopener noreferrer\">46-point capex thread</a>, the poster explains this means no peak within the visibility customers give, not that capex never peaks. They link <a href=\"https://stockanalysis.com/stocks/nvda/transcripts/806285-30th-annual-ubs-global-technology-and-ai-conference/\" target=\"_blank\" rel=\"noopener noreferrer\">a transcript</a>, which I did not read. In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yaw2iu/\" target=\"_blank\" rel=\"noopener noreferrer\">Fox Business thread</a>, the poster says she stated export controls will not affect revenues. I did not check that against the transcript.</p>",
+              "text": "Kress said at UBS there is \"really no data showing AI capex will peak\", and a Fox Business headline says growth plans are \"completely still intact\". In the 46-point capex thread , the poster explains this means no peak within the visibility customers give, not that capex never peaks. They link a transcript , which I did not read. In the Fox Business thread , the poster says she stated export controls will not affect revenues. I did not check that against the transcript. Reported · quotes as posted; the transcript was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · quotes as posted; the transcript was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>NVIDIA announced expanded export-control compliance programs on 30 November, including an externally hired Chief Compliance Officer reporting to the CEO and board.</strong>",
+              "html": "<p><strong>NVIDIA announced expanded export-control compliance programs on 30 November, including an externally hired Chief Compliance Officer reporting to the CEO and board.</strong> The release adds a Chief Security Officer and a VP of Global Intelligence/National Security. It requires Fleet Intelligence, which &quot;covers over 100,000 datacenter GPUs in the field&quot;, for non-US neocloud providers, and applies Commerce's new remote-access rules worldwide. No post on the hot list discussed it. <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "NVIDIA announced expanded export-control compliance programs on 30 November, including an externally hired Chief Compliance Officer reporting to the CEO and board. The release adds a Chief Security Officer and a VP of Global Intelligence/National Security. It requires Fleet Intelligence, which \"covers over 100,000 datacenter GPUs in the field\", for non-US neocloud providers, and applies Commerce's new remote-access rules worldwide. No post on the hot list discussed it. source Verified against the NVIDIA Newsroom",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\" target=\"_blank\" rel=\"noopener noreferrer\">the NVIDIA Newsroom</a></p>",
+              "updated": null,
+              "sources": [
+                "nvidianews.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Products and data center",
+          "category": "products",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>NVIDIA and partners announced more than 200,000 Blackwell and Rubin GPUs for Israeli AI factories coming online through 2030.</strong>",
+              "html": "<p><strong>NVIDIA and partners announced more than 200,000 Blackwell and Rubin GPUs for Israeli AI factories coming online through 2030.</strong> The partners are Crusoe, Highrise AI, Nebius and SDS AI, and the release says the buildout is &quot;already underway&quot;. By NVIDIA's figures, SDS AI is adding &quot;30,240 NVIDIA Rubin GPUs&quot; through 2027, and Nebius has &quot;more than 200 megawatts of contracted capacity in Israel&quot;. The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y9dr0s/\" target=\"_blank\" rel=\"noopener noreferrer\">130-point thread</a> is almost entirely political argument and says little about the deal.</p>",
+              "text": "NVIDIA and partners announced more than 200,000 Blackwell and Rubin GPUs for Israeli AI factories coming online through 2030. The partners are Crusoe, Highrise AI, Nebius and SDS AI, and the release says the buildout is \"already underway\". By NVIDIA's figures, SDS AI is adding \"30,240 NVIDIA Rubin GPUs\" through 2027, and Nebius has \"more than 200 megawatts of contracted capacity in Israel\". The 130-point thread is almost entirely political argument and says little about the deal. Verified against the NVIDIA Newsroom , 30 November",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout\" target=\"_blank\" rel=\"noopener noreferrer\">the NVIDIA Newsroom</a>, 30 November</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "nvidianews.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>AWS plans 2 million more NVIDIA GPUs across 2027 and 2028, and Vera Rubin is now generally available on EC2.</strong>",
+              "html": "<p><strong>AWS plans 2 million more NVIDIA GPUs across 2027 and 2028, and Vera Rubin is now generally available on EC2.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yaaww2/\" target=\"_blank\" rel=\"noopener noreferrer\">26-point post</a> has one reply. A daily-thread comment adds that AWS cited a benchmark in which Trainium 3 delivered &quot;more than twice the tokens per dollar&quot; of GB300. That is AWS's claim as relayed, and it is unreproduced. In the separate <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y953oz/\" target=\"_blank\" rel=\"noopener noreferrer\">CUDA thread</a>, one commenter argues the moat is in libraries like cuDNN and NCCL rather than in CUDA code. Another puts NVIDIA's inference share &quot;as low as 60%&quot;, with no source.</p>",
+              "text": "AWS plans 2 million more NVIDIA GPUs across 2027 and 2028, and Vera Rubin is now generally available on EC2. The 26-point post has one reply. A daily-thread comment adds that AWS cited a benchmark in which Trainium 3 delivered \"more than twice the tokens per dollar\" of GB300. That is AWS's claim as relayed, and it is unreproduced. In the separate CUDA thread , one commenter argues the moat is in libraries like cuDNN and NCCL rather than in CUDA code. Another puts NVIDIA's inference share \"as low as 60%\", with no source. Verified against NVIDIA's AWS blog for the GPU plan and general availability; the Trainium figure is Single source",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's AWS blog</a> for the GPU plan and general availability; the Trainium figure is Single source</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "blogs.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Cerebras and NVIDIA announced a multiyear collaboration that pairs GB300 NVL72 for prompt processing with Cerebras CS-3 for token generation.</strong>",
+              "html": "<p><strong>Cerebras and NVIDIA announced a multiyear collaboration that pairs GB300 NVL72 for prompt processing with Cerebras CS-3 for token generation.</strong> The release says it is &quot;expected to be available through Cerebras Cloud this year&quot;, with Vera Rubin and CS-4 and CS-5 on the 2027 roadmap. In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ya3he8/\" target=\"_blank\" rel=\"noopener noreferrer\">23-point thread</a>, one commenter says Cerebras has become &quot;a nvidia neocloud&quot;. Another finds it odd given NVIDIA's Groq deal.</p>",
+              "text": "Cerebras and NVIDIA announced a multiyear collaboration that pairs GB300 NVL72 for prompt processing with Cerebras CS-3 for token generation. The release says it is \"expected to be available through Cerebras Cloud this year\", with Vera Rubin and CS-4 and CS-5 on the 2027 roadmap. In the 23-point thread , one commenter says Cerebras has become \"a nvidia neocloud\". Another finds it odd given NVIDIA's Groq deal. Verified against the NVIDIA Newsroom",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference\" target=\"_blank\" rel=\"noopener noreferrer\">the NVIDIA Newsroom</a></p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "nvidianews.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>NVIDIA's GTC D.C. releases also cover US manufacturing that &quot;could support more than 300,000 American manufacturing jobs&quot; and new open models.</strong>",
+              "html": "<p><strong>NVIDIA's GTC D.C. releases also cover US manufacturing that &quot;could support more than 300,000 American manufacturing jobs&quot; and new open models.</strong> On manufacturing, NVIDIA and partners &quot;plan to produce up to $500 billion in advanced computing infrastructure in the U.S.&quot;, and Foxconn's Houston DSX POD containers are &quot;Expected in early 2027&quot;. In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ya180i/\" target=\"_blank\" rel=\"noopener noreferrer\">45-point thread</a>, one commenter notes the jobs are partly existing supply-chain jobs, not new hires, and others compare it to Foxconn's Wisconsin promises. The open-models release says Nemotron 4 Super is &quot;expected to be available in early 2027&quot; and an 8-billion-parameter Nemotron 3.5 Decision is &quot;planned for release mid-December&quot;; its <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ya4z0s/\" target=\"_blank\" rel=\"noopener noreferrer\">7-point post</a> has no comments.</p>",
+              "text": "NVIDIA's GTC D.C. releases also cover US manufacturing that \"could support more than 300,000 American manufacturing jobs\" and new open models. On manufacturing, NVIDIA and partners \"plan to produce up to $500 billion in advanced computing infrastructure in the U.S.\", and Foxconn's Houston DSX POD containers are \"Expected in early 2027\". In the 45-point thread , one commenter notes the jobs are partly existing supply-chain jobs, not new hires, and others compare it to Foxconn's Wisconsin promises. The open-models release says Nemotron 4 Super is \"expected to be available in early 2027\" and an 8-billion-parameter Nemotron 3.5 Decision is \"planned for release mid-December\"; its 7-point post has no comments. Verified against the NVIDIA Newsroom for manufacturing and open models",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the NVIDIA Newsroom for <a href=\"https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers\" target=\"_blank\" rel=\"noopener noreferrer\">manufacturing</a> and <a href=\"https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries\" target=\"_blank\" rel=\"noopener noreferrer\">open models</a></p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "nvidianews.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Valuation and price action",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Semafor reports that White House officials say Trump is serious about a government stake in NVIDIA, and Forbes says the stock rose premarket on it.</strong>",
+              "html": "<p><strong>Semafor reports that White House officials say Trump is serious about a government stake in NVIDIA, and Forbes says the stock rose premarket on it.</strong> Per the search summary, Semafor says he had not yet raised it with the company, and no size or terms were given; Forbes and another outlet put the premarket gain at about 4% and about 2%. The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ya3kuz/\" target=\"_blank\" rel=\"noopener noreferrer\">39-point thread</a> is political argument. A separate <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yaywdv/\" target=\"_blank\" rel=\"noopener noreferrer\">34-point gallery post</a> estimates Trump's personal holding at about 21,400 shares. CBS instead reports tens of millions of dollars in shares per his financial disclosures. Treasury Secretary Bessent's August 2025 &quot;not on the table&quot; remark predates this.</p>",
+              "text": "Semafor reports that White House officials say Trump is serious about a government stake in NVIDIA, and Forbes says the stock rose premarket on it. Per the search summary, Semafor says he had not yet raised it with the company, and no size or terms were given; Forbes and another outlet put the premarket gain at about 4% and about 2%. The 39-point thread is political argument. A separate 34-point gallery post estimates Trump's personal holding at about 21,400 shares. CBS instead reports tens of millions of dollars in shares per his financial disclosures. Treasury Secretary Bessent's August 2025 \"not on the table\" remark predates this. Reported · Semafor and Forbes via search, not read; the share estimate is the poster's",
+              "status": "reported",
+              "status_html": "<p>Reported · <a href=\"https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang\" target=\"_blank\" rel=\"noopener noreferrer\">Semafor</a> and <a href=\"https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/\" target=\"_blank\" rel=\"noopener noreferrer\">Forbes</a> via search, not read; the share estimate is the poster's</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "semafor.com",
+                "Forbes"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A link post says NVIDIA is weighing sweeping board changes amid governance scrutiny.</strong>",
+              "html": "<p><strong>A link post says NVIDIA is weighing sweeping board changes amid governance scrutiny.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y9ci2z/\" target=\"_blank\" rel=\"noopener noreferrer\">97-point thread</a>, one commenter says it traces to a Semafor post on X citing sources. Another says the company already denied it. Several commenters want directors voted out at the June annual meeting. A search found Semafor's earlier reporting on board tenure and the reinstatement push, but not this story or a denial.</p>",
+              "text": "A link post says NVIDIA is weighing sweeping board changes amid governance scrutiny. In the 97-point thread , one commenter says it traces to a Semafor post on X citing sources. Another says the company already denied it. Several commenters want directors voted out at the June annual meeting. A search found Semafor's earlier reporting on board tenure and the reinstatement push, but not this story or a denial. Unconfirmed · searched for the Semafor report and an NVIDIA denial; neither found. Thread",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched for the Semafor report and an NVIDIA denial; neither found. <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1y9ci2z/\" target=\"_blank\" rel=\"noopener noreferrer\">Thread</a></p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "The sub treats the testimony as a &quot;nothing burger&quot; and the hearings as politics aimed at Trump.",
+              "html": "<p>The sub treats the testimony as a &quot;nothing burger&quot; and the hearings as politics aimed at Trump. Most replies argue that NVIDIA cannot police resale chains through third and fourth parties. A minority calls the board &quot;Judas&quot; or doubts Kress. The 80-point &quot;generational buying opportunity&quot; link post from 29 November is still on hot with no new information.</p>",
+              "text": "The sub treats the testimony as a \"nothing burger\" and the hearings as politics aimed at Trump. Most replies argue that NVIDIA cannot police resale chains through third and fourth parties. A minority calls the board \"Judas\" or doubts Kress. The 80-point \"generational buying opportunity\" link post from 29 November is still on hot with no new information.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> NVDA_Stock (22 posts in the hot list via the scan; the 30 November AutoModerator thread skipped; the 1 and 2 December daily threads read…",
+              "html": "<p><strong>Read:</strong> NVDA_Stock (22 posts in the hot list via the scan; the 30 November AutoModerator thread skipped; the 1 and 2 December daily threads read because testimony details broke there). <strong>Sources checked:</strong> NVIDIA SEC filings (EDGAR company page read directly), the NVIDIA Newsroom (archive pages 1 to 5 read directly, back to 23 November), NVIDIA investor events by search only. The Hill's PDF of Huang's statement loaded but could not be read as text.</p>",
+              "text": "Read: NVDA_Stock (22 posts in the hot list via the scan; the 30 November AutoModerator thread skipped; the 1 and 2 December daily threads read because testimony details broke there). Sources checked: NVIDIA SEC filings (EDGAR company page read directly), the NVIDIA Newsroom (archive pages 1 to 5 read directly, back to 23 November), NVIDIA investor events by search only. The Hill's PDF of Huang's statement loaded but could not be read as text.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> NVIDIA Announces Expanded National Security and Export Controls Compliance Programs (30 November), covered under Company news.",
+              "html": "<p><strong>Announced, not discussed:</strong> <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA Announces Expanded National Security and Export Controls Compliance Programs</a> (30 November), covered under Company news. <a href=\"https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research</a> (1 December), an umbrella release for the GTC D.C. items, not read.</p>",
+              "text": "Announced, not discussed: NVIDIA Announces Expanded National Security and Export Controls Compliance Programs (30 November), covered under Company news. NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research (1 December), an umbrella release for the GTC D.C. items, not read. Verified against the NVIDIA Newsroom archive and EDGAR; no 10-Q, and no filing since 23 November",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the NVIDIA Newsroom archive and EDGAR; no 10-Q, and no filing since 23 November</p>",
+              "updated": null,
+              "sources": [
+                "nvidianews.nvidia.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> &quot;nvl72&quot; is covered under Must know.",
+              "html": "<p><strong>Flagged terms set aside:</strong> &quot;nvl72&quot; is covered under Must know. It also appears in an older post on NVIDIA and Microsoft at Ignite, which has no comments and predates 26 November. &quot;enterprises&quot; is a generic word from the Israel and open-models releases, both covered under Products.</p>",
+              "text": "Flagged terms set aside: \"nvl72\" is covered under Must know. It also appears in an older post on NVIDIA and Microsoft at Ignite, which has no comments and predates 26 November. \"enterprises\" is a generic word from the Israel and open-models releases, both covered under Products.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "title": "NVDA stock digest",
@@ -1854,32 +2113,57 @@
       "lead_html": null,
       "items": [
         {
-          "headline": "<strong>Three House committee chairs asked Huang for a joint closed-door briefing on 18 November 2026, about his contacts with Megaspeed executive Alice Huang.</strong>",
-          "html": "<p><strong>Three House committee chairs asked Huang for a joint closed-door briefing on 18 November 2026, about his contacts with Megaspeed executive Alice Huang.</strong> The chairs are Mast (Foreign Affairs), Moolenaar (China Select Committee) and Crawford (Intelligence). The letter is dated 4 November and asks for a reply by 11 November. Coverage describes it as a voluntary request, not a subpoena. Since his resignation, Mast has said Huang indicated he is willing to appear, per CNN's live coverage; no confirmed date was found.</p>",
-          "text": "Three House committee chairs asked Huang for a joint closed-door briefing on 18 November 2026, about his contacts with Megaspeed executive Alice Huang. The chairs are Mast (Foreign Affairs), Moolenaar (China Select Committee) and Crawford (Intelligence). The letter is dated 4 November and asks for a reply by 11 November. Coverage describes it as a voluntary request, not a subpoena. Since his resignation, Mast has said Huang indicated he is willing to appear, per CNN's live coverage; no confirmed date was found. Reported · Analytics Insight , RedState and CNN ; no house.gov copy found · 2026-11-14",
+          "headline": "<strong>Congressional testimony on Megaspeed and Alice Huang.</strong>",
+          "html": "<p><strong>Congressional testimony on Megaspeed and Alice Huang.</strong> Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of &quot;willful blindness&quot;. Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Senate Banking Chairman Tim Scott requested a public hearing with Huang on 3 December and with Lutnick on 10 December; reports say the dates were not final.</p>",
+          "text": "Congressional testimony on Megaspeed and Alice Huang. Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of \"willful blindness\". Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Senate Banking Chairman Tim Scott requested a public hearing with Huang on 3 December and with Lutnick on 10 December; reports say the dates were not final. Reported · CNBC and CNBC on the interview; Axios and Al Jazeera on the Senate dates; all via search · 2026-12-02",
           "status": "reported",
-          "status_html": "<p>Reported · <a href=\"https://www.analyticsinsight.net/news/house-republicans-ask-nvidia-ceo-jensen-huang-for-closed-door-briefing\" target=\"_blank\" rel=\"noopener noreferrer\">Analytics Insight</a>, <a href=\"https://redstate.com/ben-smith/2026/11/05/gop-chairmen-want-answers-from-nvidias-jensen-huang-after-alleged-chinese-spy-plot-n2209092\" target=\"_blank\" rel=\"noopener noreferrer\">RedState</a> and <a href=\"https://www.cnn.com/2026/11/11/business/live-news/nvidia-jensen-huang-investigation-fallout\" target=\"_blank\" rel=\"noopener noreferrer\">CNN</a>; no house.gov copy found · 2026-11-14</p>",
-          "updated": "2026-11-14",
+          "status_html": "<p>Reported · <a href=\"https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> on the interview; <a href=\"https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a> and <a href=\"https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a> on the Senate dates; all via search · 2026-12-02</p>",
+          "updated": "2026-12-02",
           "sources": [
-            "analyticsinsight.net",
-            "redstate.com",
-            "cnn.com"
+            "CNBC",
+            "axios.com",
+            "aljazeera.com"
           ],
-          "due": "2026-11-18",
-          "due_label": "requested briefing date"
+          "due": "2026-12-03",
+          "due_label": "Senate Banking's requested hearing date, not confirmed"
         },
         {
-          "headline": "<strong>The permanent CEO search after Jensen Huang's resignation on 12 November 2026.</strong>",
-          "html": "<p><strong>The permanent CEO search after Jensen Huang's resignation on 12 November 2026.</strong> Huang stepped down as president, CEO and director with immediate effect. CFO Colette Kress is interim CEO and stays CFO, and Harvey C. Jones became the board's first chair. The board says it will consider internal and external candidates. It told CNBC, as quoted on the sub, that it has not chosen a search firm or &quot;formally engaged any potential candidates&quot;. Altimeter's Gerstner and Atreides' Baker have asked the board, in a reported letter, not to rush and to keep Huang's return &quot;on the table&quot;. A claim that the FT reported an approach to Arm's Rene Haas is unconfirmed. On 16 November a source told CNBC the board is not considering bringing Huang back, the same day President Trump said &quot;I would not mind seeing that&quot;, per CBS. A reinstatement petition reportedly has more than 180,000 signatures. On the 17 November earnings call, chair Harvey Jones said, as reported, that the board &quot;does not intend to reinstate Jensen as CEO&quot;, and that Heidrick &amp; Struggles is running the search. Huang posted the same day that he &quot;would be honoured&quot; to return. Bill Ackman says the board is failing its fiduciary duties. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. As of 23 November, the sub's top post was a screenshot said to be a Trump post asking the board to rehire Huang; it was never sourced. By 26 November, search results show an 8-K dated 23 November that refers to &quot;the reinstatement of Mr. Huang&quot; and says Kress continues as CFO, and the sub is posting a pasted account of his first all-hands meeting as CEO. The filing was not opened, so the board's wording and vote are unread. If it holds, the search is over; watch for confirmation in the NVIDIA Newsroom and for the 10-Q.</p>",
-          "text": "The permanent CEO search after Jensen Huang's resignation on 12 November 2026. Huang stepped down as president, CEO and director with immediate effect. CFO Colette Kress is interim CEO and stays CFO, and Harvey C. Jones became the board's first chair. The board says it will consider internal and external candidates. It told CNBC, as quoted on the sub, that it has not chosen a search firm or \"formally engaged any potential candidates\". Altimeter's Gerstner and Atreides' Baker have asked the board, in a reported letter, not to rush and to keep Huang's return \"on the table\". A claim that the FT reported an approach to Arm's Rene Haas is unconfirmed. On 16 November a source told CNBC the board is not considering bringing Huang back, the same day President Trump said \"I would not mind seeing that\", per CBS. A reinstatement petition reportedly has more than 180,000 signatures. On the 17 November earnings call, chair Harvey Jones said, as reported, that the board \"does not intend to reinstate Jensen as CEO\", and that Heidrick & Struggles is running the search. Huang posted the same day that he \"would be honoured\" to return. Bill Ackman says the board is failing its fiduciary duties. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. As of 23 November, the sub's top post was a screenshot said to be a Trump post asking the board to rehire Huang; it was never sourced. By 26 November, search results show an 8-K dated 23 November that refers to \"the reinstatement of Mr. Huang\" and says Kress continues as CFO, and the sub is posting a pasted account of his first all-hands meeting as CEO. The filing was not opened, so the board's wording and vote are unread. If it holds, the search is over; watch for confirmation in the NVIDIA Newsroom and for the 10-Q. Verified against the 8-K exhibit for the resignation and interim roles; the reinstatement is Reported via a 23 November 8-K seen only in search results; the board's earlier stance, the search firm, Huang's post and the proxy-access point are Reported via Al Jazeera , Fox Business and Finimize · 2026-11-26",
+          "headline": "<strong>Jensen Huang was reinstated as president, CEO and director on 23 November 2026, eleven days after resigning, and the board itself is now under scrutiny.</strong>",
+          "html": "<p><strong>Jensen Huang was reinstated as president, CEO and director on 23 November 2026, eleven days after resigning, and the board itself is now under scrutiny.</strong> He resigned on 12 November, with CFO Colette Kress as interim CEO. On the 17 November call, chair Harvey Jones said, as reported, that the board &quot;does not intend to reinstate Jensen&quot;. The board reversed that on 23 November, and Kress remains CFO. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. On 1 December a sub post said NVIDIA is weighing &quot;sweeping board changes&quot;, which traces to Semafor sources per a commenter; it is unconfirmed, and a commenter says the company denied it. Watch for board changes and the proxy.</p>",
+          "text": "Jensen Huang was reinstated as president, CEO and director on 23 November 2026, eleven days after resigning, and the board itself is now under scrutiny. He resigned on 12 November, with CFO Colette Kress as interim CEO. On the 17 November call, chair Harvey Jones said, as reported, that the board \"does not intend to reinstate Jensen\". The board reversed that on 23 November, and Kress remains CFO. As reported, Huang can nominate two directors under proxy access, and the next annual meeting is expected around June 2027. On 1 December a sub post said NVIDIA is weighing \"sweeping board changes\", which traces to Semafor sources per a commenter; it is unconfirmed, and a commenter says the company denied it. Watch for board changes and the proxy. Verified against the 8-K exhibit for the resignation, and against the NVIDIA Newsroom archive listing \"NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director\" (23 November) plus the 23 November 8-K on EDGAR for the reinstatement; the proxy-access point is Reported via Finimize ; the board-changes report is Unconfirmed · 2026-12-02",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K exhibit</a> for the resignation and interim roles; the reinstatement is Reported via <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">a 23 November 8-K</a> seen only in search results; the board's earlier stance, the search firm, Huang's post and the proxy-access point are Reported via <a href=\"https://www.aljazeera.com/economy/2026/11/18/nvidia-shoots-down-calls-for-jensen-huangs-return-amid-strong-earnings\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a>, <a href=\"https://www.foxbusiness.com/business-leaders/bill-ackman-blasts-nvidias-board-over-jensen-huangs-ouster-says-panicked\" target=\"_blank\" rel=\"noopener noreferrer\">Fox Business</a> and <a href=\"https://finimize.com/content/jensen-huang-still-has-a-say-in-nvidias-board-picks\" target=\"_blank\" rel=\"noopener noreferrer\">Finimize</a> · 2026-11-26</p>",
-          "updated": "2026-11-26",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the 8-K exhibit</a> for the resignation, and against the NVIDIA Newsroom archive listing &quot;NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director&quot; (23 November) plus the 23 November 8-K on <a href=\"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR</a> for the reinstatement; the proxy-access point is Reported via <a href=\"https://finimize.com/content/jensen-huang-still-has-a-say-in-nvidias-board-picks\" target=\"_blank\" rel=\"noopener noreferrer\">Finimize</a>; the board-changes report is Unconfirmed · 2026-12-02</p>",
+          "updated": "2026-12-02",
           "sources": [
             "SEC filing",
-            "aljazeera.com",
-            "foxbusiness.com",
             "finimize.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>NVIDIA's expanded export-control compliance programs, announced 30 November 2026.</strong>",
+          "html": "<p><strong>NVIDIA's expanded export-control compliance programs, announced 30 November 2026.</strong> They add a Chief Compliance Officer reporting to the CEO and board, being sought from &quot;external candidates&quot;, plus a Chief Security Officer and a VP of Global Intelligence/National Security. Non-US neocloud providers must use Fleet Intelligence, and Commerce's remote-access rules apply worldwide. Kress told the UBS conference, as reported, that customers must now certify they understand who may use their data centers before NVIDIA ships. Watch for the Chief Compliance Officer appointment.</p>",
+          "text": "NVIDIA's expanded export-control compliance programs, announced 30 November 2026. They add a Chief Compliance Officer reporting to the CEO and board, being sought from \"external candidates\", plus a Chief Security Officer and a VP of Global Intelligence/National Security. Non-US neocloud providers must use Fleet Intelligence, and Commerce's remote-access rules apply worldwide. Kress told the UBS conference, as reported, that customers must now certify they understand who may use their data centers before NVIDIA ships. Watch for the Chief Compliance Officer appointment. Verified against the NVIDIA Newsroom ; the certification step is Reported via search · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\" target=\"_blank\" rel=\"noopener noreferrer\">the NVIDIA Newsroom</a>; the certification step is Reported via search · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "nvidianews.nvidia.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>A US government stake in NVIDIA.</strong>",
+          "html": "<p><strong>A US government stake in NVIDIA.</strong> Semafor reported on 1 December that White House officials say Trump is serious about one but has not raised it with the company; no size or terms were given. Bessent said in August 2025 that a stake &quot;seems not on the table right now&quot;. CBS reports Trump personally holds tens of millions of dollars in NVIDIA shares, per his disclosures. Watch for any approach to the company or a statement from NVIDIA.</p>",
+          "text": "A US government stake in NVIDIA. Semafor reported on 1 December that White House officials say Trump is serious about one but has not raised it with the company; no size or terms were given. Bessent said in August 2025 that a stake \"seems not on the table right now\". CBS reports Trump personally holds tens of millions of dollars in NVIDIA shares, per his disclosures. Watch for any approach to the company or a statement from NVIDIA. Reported · Semafor and CBS via search, not read · 2026-12-02",
+          "status": "reported",
+          "status_html": "<p>Reported · <a href=\"https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang\" target=\"_blank\" rel=\"noopener noreferrer\">Semafor</a> and <a href=\"https://www.cbsnews.com/news/trump-administration-stakes-companies-nvidia-investment/\" target=\"_blank\" rel=\"noopener noreferrer\">CBS</a> via search, not read · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "semafor.com",
+            "cbsnews.com"
           ],
           "due": null,
           "due_label": null
@@ -1933,18 +2217,18 @@
       "items": [
         {
           "headline": "<strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong>",
-          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. NVIDIA presents at the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT. Huang gives the GTC Washington, D.C. keynote the same day at 2:00 p.m. ET, per search results for NVIDIA's event pages. As of 29 November, search shows no 10-Q filed; FourWeekMBA calculates the SEC deadline as 4 December.</p>",
-          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". NVIDIA presents at the UBS Global Technology and AI Conference on 1 December at 6:35 a.m. PT. Huang gives the GTC Washington, D.C. keynote the same day at 2:00 p.m. ET, per search results for NVIDIA's event pages. As of 29 November, search shows no 10-Q filed; FourWeekMBA calculates the SEC deadline as 4 December. Verified against the results release and the event release ; the GTC keynote is Reported via search results for NVIDIA's GTC D.C. page ; the 10-Q deadline is FourWeekMBA 's arithmetic · 2026-11-29",
+          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. At the UBS conference on 1 December, Kress said, as reported, that the company &quot;needed to follow through with more diligence&quot; on risk disclosures. She also declined to discuss a reported SEC investigation. As of 2 December, EDGAR shows no 10-Q for the quarter ended 25 October. Outlets put the deadline at 4 December; a sub commenter says a five-day extension would take it to 9 December.</p>",
+          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". At the UBS conference on 1 December, Kress said, as reported, that the company \"needed to follow through with more diligence\" on risk disclosures. She also declined to discuss a reported SEC investigation. As of 2 December, EDGAR shows no 10-Q for the quarter ended 25 October. Outlets put the deadline at 4 December; a sub commenter says a five-day extension would take it to 9 December. Verified against the results release and EDGAR for no 10-Q yet; Kress's remarks are Reported via CFO Dive · 2026-12-02",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a> and <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322\" target=\"_blank\" rel=\"noopener noreferrer\">the event release</a>; the GTC keynote is Reported via search results for <a href=\"https://www.nvidia.com/en-us/gtc/dc/\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's GTC D.C. page</a>; the 10-Q deadline is <a href=\"https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/\" target=\"_blank\" rel=\"noopener noreferrer\">FourWeekMBA</a>'s arithmetic · 2026-11-29</p>",
-          "updated": "2026-11-29",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a> and <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001045810&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR</a> for no 10-Q yet; Kress's remarks are Reported via <a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener noreferrer\">CFO Dive</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
           "sources": [
             "nvidianews.nvidia.com",
-            "nvidia.com",
-            "fourweekmba.com"
+            "SEC filing",
+            "cfodive.com"
           ],
-          "due": "2026-12-01",
-          "due_label": "UBS conference appearance"
+          "due": "2026-12-04",
+          "due_label": "10-Q deadline, as calculated by outlets"
         }
       ]
     },
@@ -1966,6 +2250,20 @@
           ],
           "due": null,
           "due_label": null
+        },
+        {
+          "headline": "<strong>Kyber Galaxy: a Vera Rubin NVL72 system redesigned with SpaceX for orbit, announced 1 December 2026 and &quot;launching in 2027&quot;.</strong>",
+          "html": "<p><strong>Kyber Galaxy: a Vera Rubin NVL72 system redesigned with SpaceX for orbit, announced 1 December 2026 and &quot;launching in 2027&quot;.</strong> It &quot;connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs&quot; and is &quot;to be integrated&quot; with solar-powered SpaceX satellites. No launch date has been given. A sub commenter's &quot;$9.1 trillion&quot; value has no source.</p>",
+          "text": "Kyber Galaxy: a Vera Rubin NVL72 system redesigned with SpaceX for orbit, announced 1 December 2026 and \"launching in 2027\". It \"connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs\" and is \"to be integrated\" with solar-powered SpaceX satellites. No launch date has been given. A sub commenter's \"$9.1 trillion\" value has no source. Verified against the NVIDIA Newsroom and Ian Buck's blog · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\" target=\"_blank\" rel=\"noopener noreferrer\">the NVIDIA Newsroom</a> and <a href=\"https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/\" target=\"_blank\" rel=\"noopener noreferrer\">Ian Buck's blog</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "nvidianews.nvidia.com",
+            "blogs.nvidia.com"
+          ],
+          "due": null,
+          "due_label": null
         }
       ]
     },
@@ -1974,6 +2272,32 @@
       "sub": false,
       "lead_html": null,
       "items": [
+        {
+          "headline": "<strong>More than 200,000 Blackwell and Rubin GPUs for Israeli AI factories, with Crusoe, Highrise AI, Nebius and SDS AI, coming online in phases through 2030.</strong>",
+          "html": "<p><strong>More than 200,000 Blackwell and Rubin GPUs for Israeli AI factories, with Crusoe, Highrise AI, Nebius and SDS AI, coming online in phases through 2030.</strong> Announced 30 November 2026 and &quot;already underway&quot;. SDS AI is adding 30,240 Rubin GPUs through 2027 and plans 100,000 by 2029, per NVIDIA.</p>",
+          "text": "More than 200,000 Blackwell and Rubin GPUs for Israeli AI factories, with Crusoe, Highrise AI, Nebius and SDS AI, coming online in phases through 2030. Announced 30 November 2026 and \"already underway\". SDS AI is adding 30,240 Rubin GPUs through 2027 and plans 100,000 by 2029, per NVIDIA. Verified against the NVIDIA Newsroom · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout\" target=\"_blank\" rel=\"noopener noreferrer\">the NVIDIA Newsroom</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "nvidianews.nvidia.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>AWS plans &quot;2 million additional NVIDIA GPUs&quot; across 2027 and 2028.</strong>",
+          "html": "<p><strong>AWS plans &quot;2 million additional NVIDIA GPUs&quot; across 2027 and 2028.</strong> Vera Rubin became generally available on EC2 on 1 December. AWS also pitches Trainium 3 on cost per token, which is its own claim.</p>",
+          "text": "AWS plans \"2 million additional NVIDIA GPUs\" across 2027 and 2028. Vera Rubin became generally available on EC2 on 1 December. AWS also pitches Trainium 3 on cost per token, which is its own claim. Verified against NVIDIA's AWS blog · 2026-12-02",
+          "status": "verified",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/\" target=\"_blank\" rel=\"noopener noreferrer\">NVIDIA's AWS blog</a> · 2026-12-02</p>",
+          "updated": "2026-12-02",
+          "sources": [
+            "blogs.nvidia.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
         {
           "headline": "<strong>NVIDIA has proposed converting Apollo-backed Brightspeed telephone buildings into small AI data centres: more than 130 sites, roughly 1 GW of power, as many as 20 states.</strong>",
           "html": "<p><strong>NVIDIA has proposed converting Apollo-backed Brightspeed telephone buildings into small AI data centres: more than 130 sites, roughly 1 GW of power, as many as 20 states.</strong> These are talks reported by The Information, with a written proposal said to have gone in on 4 November. Brightspeed is reportedly near bankruptcy. Watch for confirmation from either company.</p>",
@@ -1996,8 +2320,8 @@
       "items": [
         {
           "headline": "<strong>Why Megaspeed was never put on the entity list.</strong>",
-          "html": "<p><strong>Why Megaspeed was never put on the entity list.</strong> As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its &quot;no sell&quot; list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges.</p>",
-          "text": "Why Megaspeed was never put on the entity list. As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its \"no sell\" list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges. Reported · Axios via AI Weekly ; the joint statement via CNBC , not read at source · 2026-11-17",
+          "html": "<p><strong>Why Megaspeed was never put on the entity list.</strong> As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its &quot;no sell&quot; list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges. The 1 December deadline for Lutnick's answers has passed; this run did not check whether he replied.</p>",
+          "text": "Why Megaspeed was never put on the entity list. As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its \"no sell\" list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges. The 1 December deadline for Lutnick's answers has passed; this run did not check whether he replied. Reported · Axios via AI Weekly ; the joint statement via CNBC , not read at source · 2026-11-17",
           "status": "reported",
           "status_html": "<p>Reported · Axios via <a href=\"https://aiweekly.co/alerts/bessent-confronts-lutnick-over-megaspeed-entity-list-delay\" target=\"_blank\" rel=\"noopener noreferrer\">AI Weekly</a>; the joint statement via <a href=\"https://www.cnbc.com/2026/11/17/megaspeed-investigation-nvidia-jensen-huang.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a>, not read at source · 2026-11-17</p>",
           "updated": "2026-11-17",
