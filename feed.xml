@@ -5,8 +5,15 @@
   <link href="https://awong-pepperoni.github.io/nvda-stock-digest/"/>
   <link rel="self" href="https://awong-pepperoni.github.io/nvda-stock-digest/feed.xml"/>
   <id>https://awong-pepperoni.github.io/nvda-stock-digest/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
   <author><name>awong-pepperoni</name></author>
+  <entry>
+    <title>NVDA stock digest, 2026-12-05</title>
+    <link href="https://awong-pepperoni.github.io/nvda-stock-digest/"/>
+    <id>tag:awong-pepperoni.github.io,2026:nvda_stock/2026-12-05</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="html">&lt;p&gt;Two stories dominated this run. NVIDIA missed its 10-Q deadline on 4 December and filed a late-filing notice that, as reported and as pasted by a commenter, names material weaknesses in its internal controls. Huang also testified in public before Senate Banking on 3 December. The stock fell sharply on the filing news, and most other posts are reaction to the hearing. Official sources were checked by search only, because direct EDGAR and Newsroom fetches need approval an unattended run cannot give.&lt;/p&gt;&lt;p&gt;&lt;a href="https://awong-pepperoni.github.io/nvda-stock-digest/"&gt;Read the full run&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>NVDA stock digest, 2026-12-02</title>
     <link href="https://awong-pepperoni.github.io/nvda-stock-digest/"/>

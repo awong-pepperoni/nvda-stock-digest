@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-05",
   "meta": {
     "feed": "nvda_stock",
     "title": "NVDA Stock Digest",
@@ -22,6 +22,174 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-05",
+      "title": "NVDA stock digest",
+      "intro_html": "<p>Two stories dominated this run. NVIDIA missed its 10-Q deadline on 4 December and filed a late-filing notice that, as reported and as pasted by a commenter, names material weaknesses in its internal controls. Huang also testified in public before Senate Banking on 3 December. The stock fell sharply on the filing news, and most other posts are reaction to the hearing. Official sources were checked by search only, because direct EDGAR and Newsroom fetches need approval an unattended run cannot give.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>NVIDIA missed the 4 December 10-Q deadline and filed a Form 12b-25 late-filing notice that names material weaknesses in its internal controls.</strong>",
+              "html": "<p><strong>NVIDIA missed the 4 December 10-Q deadline and filed a Form 12b-25 late-filing notice that names material weaknesses in its internal controls.</strong> As reported, it is the first missed quarterly deadline since September 2006, and a 12b-25 gives five more calendar days.</p>\n<ul>\n<li><strong>Why it matters:</strong> A material weakness is the company's own admission that its controls over financial reporting failed. The notice, as reported, ties the delay to the board's investigation, the newly found weaknesses, and a review of controlled-product shipments in Taiwan. The 10-Q is also the first filing that has to describe the investigations in the company's own words.</li>\n<li><strong>What to watch:</strong> the 10-Q itself by 9 December, the end of the five-day extension; if that is missed, a commenter in the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yd0lvz/\" target=\"_blank\" rel=\"noopener noreferrer\">136-comment thread</a> expects a Nasdaq deficiency letter with a window to cure. A <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ydhfha/\" target=\"_blank\" rel=\"noopener noreferrer\">13-point post</a> is titled &quot;CFO Kress Says Nvidia Will Meet 12/9 Deadline&quot; but links only an MSN story on the share drop, and I did not find her saying so.</li>\n<li><strong>Numbers:</strong> Benzinga reports shares fell 7.7% to $138.92 on 4 December, the stock's third-worst session of 2026. A <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yd1tro/\" target=\"_blank\" rel=\"noopener noreferrer\">separate post</a> put the after-hours price at &quot;$134 and dropping&quot;. Both are as reported, not checked.</li>\n<li><strong>Caveats:</strong> One commenter pastes what they say is the notice's text from EDGAR: senior management &quot;failed to set an appropriate tone at the top&quot; and &quot;failed to report their relationships as required by NVIDIA's Code of Conduct&quot;, and outcomes of Speak Up Hotline reports about &quot;the former executive officer&quot; were not escalated. I could not read the filing, so those quotes are the commenter's. Another commenter says the notice also names a former executive, Ajay Puri, and his relationship with a Super Micro sales lead; a search found nothing on that. Many commenters call the weaknesses minor, and one argues none of this is a restatement. Another commenter notes Kress had earlier said NVIDIA would not miss the 4 December deadline.</li>\n<li><strong>Read next:</strong> <a href=\"https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026\" target=\"_blank\" rel=\"noopener noreferrer\">CASRAI on the 12b-25 notice</a></li>\n</ul>",
+              "text": "NVIDIA missed the 4 December 10-Q deadline and filed a Form 12b-25 late-filing notice that names material weaknesses in its internal controls. As reported, it is the first missed quarterly deadline since September 2006, and a 12b-25 gives five more calendar days. Why it matters: A material weakness is the company's own admission that its controls over financial reporting failed. The notice, as reported, ties the delay to the board's investigation, the newly found weaknesses, and a review of controlled-product shipments in Taiwan. The 10-Q is also the first filing that has to describe the investigations in the company's own words. What to watch: the 10-Q itself by 9 December, the end of the five-day extension; if that is missed, a commenter in the 136-comment thread expects a Nasdaq deficiency letter with a window to cure. A 13-point post is titled \"CFO Kress Says Nvidia Will Meet 12/9 Deadline\" but links only an MSN story on the share drop, and I did not find her saying so. Numbers: Benzinga reports shares fell 7.7% to $138.92 on 4 December, the stock's third-worst session of 2026. A separate post put the after-hours price at \"$134 and dropping\". Both are as reported, not checked. Caveats: One commenter pastes what they say is the notice's text from EDGAR: senior management \"failed to set an appropriate tone at the top\" and \"failed to report their relationships as required by NVIDIA's Code of Conduct\", and outcomes of Speak Up Hotline reports about \"the former executive officer\" were not escalated. I could not read the filing, so those quotes are the commenter's. Another commenter says the notice also names a former executive, Ajay Puri, and his relationship with a Super Micro sales lead; a search found nothing on that. Many commenters call the weaknesses minor, and one argues none of this is a restatement. Another commenter notes Kress had earlier said NVIDIA would not miss the 4 December deadline. Read next: CASRAI on the 12b-25 notice Reported · the 12b-25 and its reasons via CASRAI and the share move via Benzinga , both via search; EDGAR was not read this run",
+              "status": "reported",
+              "status_html": "<p>Reported · the 12b-25 and its reasons via <a href=\"https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026\" target=\"_blank\" rel=\"noopener noreferrer\">CASRAI</a> and the share move via <a href=\"https://www.benzinga.com/markets/equities/26/12/63884869/stock-market-today-nvidia-10q-filing-delay-health-care-jobs-report\" target=\"_blank\" rel=\"noopener noreferrer\">Benzinga</a>, both via search; EDGAR was not read this run</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "casrai.org",
+                "benzinga.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Huang testified in public before the Senate Banking Committee on 3 December, and warned that decoupling would &quot;concede 40, 50, 60% of the world to China&quot;.</strong>",
+              "html": "<p><strong>Huang testified in public before the Senate Banking Committee on 3 December, and warned that decoupling would &quot;concede 40, 50, 60% of the world to China&quot;.</strong> It was his first public appearance before a congressional committee, as the sole witness at a hearing on export controls. The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ychcmu/\" target=\"_blank\" rel=\"noopener noreferrer\">660-point post of that quote</a> is the top post of the run.</p>\n<ul>\n<li><strong>Why it matters:</strong> The sub reads the hearing as a bipartisan attack, and it came the day before the late filing. Separately, outlets reporting on the transcript of his closed-door House interview say Huang admitted that some messages with Trump were deleted. The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ycsn1y/\" target=\"_blank\" rel=\"noopener noreferrer\">193-point post</a> on it has the sub's most upvoted replies saying it was an auto-delete setting.</li>\n<li><strong>What to watch:</strong> Commerce Secretary Lutnick's requested Senate Banking appearance on 10 December, which reports said was not final.</li>\n<li><strong>Numbers:</strong> none beyond the dates. Outlets give two different counts of &quot;I do not recall&quot; in the House transcript, so neither is repeated here.</li>\n<li><strong>Caveats:</strong> The quote's wording matches across the Boston Globe's live coverage and two transcripts, but outlets disagree on which senator prompted it. On the messages, ABC reports Huang answered &quot;I don't recall&quot; when asked directly whether he deleted messages with Trump, while Meeks told reporters Huang acknowledged they were deleted. Per the search summary, Huang told senators Trump called him twice after he resigned, and Trump said afterwards he saw &quot;nothing criminal&quot;.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/\" target=\"_blank\" rel=\"noopener noreferrer\">Tech Policy Press transcript of the Senate testimony</a></li>\n</ul>",
+              "text": "Huang testified in public before the Senate Banking Committee on 3 December, and warned that decoupling would \"concede 40, 50, 60% of the world to China\". It was his first public appearance before a congressional committee, as the sole witness at a hearing on export controls. The 660-point post of that quote is the top post of the run. Why it matters: The sub reads the hearing as a bipartisan attack, and it came the day before the late filing. Separately, outlets reporting on the transcript of his closed-door House interview say Huang admitted that some messages with Trump were deleted. The 193-point post on it has the sub's most upvoted replies saying it was an auto-delete setting. What to watch: Commerce Secretary Lutnick's requested Senate Banking appearance on 10 December, which reports said was not final. Numbers: none beyond the dates. Outlets give two different counts of \"I do not recall\" in the House transcript, so neither is repeated here. Caveats: The quote's wording matches across the Boston Globe's live coverage and two transcripts, but outlets disagree on which senator prompted it. On the messages, ABC reports Huang answered \"I don't recall\" when asked directly whether he deleted messages with Trump, while Meeks told reporters Huang acknowledged they were deleted. Per the search summary, Huang told senators Trump called him twice after he resigned, and Trump said afterwards he saw \"nothing criminal\". Read next: Tech Policy Press transcript of the Senate testimony Reported · hearing date and title from the committee's page via search; the quote via the Boston Globe and transcripts; the messages via ABC News and NBC Washington ; none read at source",
+              "status": "reported",
+              "status_html": "<p>Reported · hearing date and title from <a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\" target=\"_blank\" rel=\"noopener noreferrer\">the committee's page</a> via search; the quote via <a href=\"https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/\" target=\"_blank\" rel=\"noopener noreferrer\">the Boston Globe</a> and transcripts; the messages via <a href=\"https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a> and <a href=\"https://www.nbcwashington.com/news/national-international/jensen-huang-closed-door-testimony-house/4191903/\" target=\"_blank\" rel=\"noopener noreferrer\">NBC Washington</a>; none read at source</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "techpolicy.press",
+                "banking.senate.gov",
+                "bostonglobe.com",
+                "abcnews.com",
+                "nbcwashington.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A NYT headline says Trump signals his support for Huang &quot;has its limits&quot;.</strong>",
+              "html": "<p><strong>A NYT headline says Trump signals his support for Huang &quot;has its limits&quot;.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ycl82n/\" target=\"_blank\" rel=\"noopener noreferrer\">58-comment thread</a> mostly attacks the Times. One commenter notes Trump also posted a rant against Senator Warren on Truth Social. A search found secondary coverage of earlier NYT reporting that Trump urged Huang to fight for his job, but not this article or what the limits are.</p>",
+              "text": "A NYT headline says Trump signals his support for Huang \"has its limits\". The 58-comment thread mostly attacks the Times. One commenter notes Trump also posted a rant against Senator Warren on Truth Social. A search found secondary coverage of earlier NYT reporting that Trump urged Huang to fight for his job, but not this article or what the limits are. Unconfirmed · the NYT article was not found or read",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · the NYT article was not found or read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Products and data center",
+          "category": "products",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A post says Hon Hai reported a 49% rise in revenue on sustained AI demand.</strong>",
+              "html": "<p><strong>A post says Hon Hai reported a 49% rise in revenue on sustained AI demand.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ydgsry/\" target=\"_blank\" rel=\"noopener noreferrer\">1-point link post</a> has no discussion. A search found Hon Hai's October 2026 sales up 46%, but not the November figure.</p>",
+              "text": "A post says Hon Hai reported a 49% rise in revenue on sustained AI demand. The 1-point link post has no discussion. A search found Hon Hai's October 2026 sales up 46%, but not the November figure. Unconfirmed · Hon Hai's November release was not found",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · Hon Hai's November release was not found</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Analyst coverage",
+          "category": "analysts",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "Goldman Sachs (James Schneider): Buy reiterated, $220 target, as reported in the 73-point post.",
+              "html": "<p>Goldman Sachs (James Schneider): Buy reiterated, $220 target, as reported in the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1ycmqyu/\" target=\"_blank\" rel=\"noopener noreferrer\">73-point post</a>. One commenter puts the forward P/E at &quot;8.5&quot;. Others say price targets are what a firm's book needs them to be.</p>",
+              "text": "Goldman Sachs (James Schneider): Buy reiterated, $220 target, as reported in the 73-point post . One commenter puts the forward P/E at \"8.5\". Others say price targets are what a firm's book needs them to be. Reported · the note is paywalled and not read",
+              "status": "reported",
+              "status_html": "<p>Reported · the note is paywalled and not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "The sub splits between &quot;nothing burger&quot; readings of the filing and the hearing and a vocal minority who expect worse.",
+              "html": "<p>The sub splits between &quot;nothing burger&quot; readings of the filing and the hearing and a vocal minority who expect worse. The 86-point <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yct85o/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;Keep Emotions out of Investing&quot;</a> post says the hearing &quot;went supremely poorly&quot;, and a 0-point post asks mods to ban the &quot;politards&quot;. A weekend-thread commenter asks whether an Anthropic researcher's post on needing less compute to train is bearish; replies say no. A 0-point post links <a href=\"https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC relaying a WSJ report</a> that OpenAI missed a revenue target; I did not read it.</p>",
+              "text": "The sub splits between \"nothing burger\" readings of the filing and the hearing and a vocal minority who expect worse. The 86-point \"Keep Emotions out of Investing\" post says the hearing \"went supremely poorly\", and a 0-point post asks mods to ban the \"politards\". A weekend-thread commenter asks whether an Anthropic researcher's post on needing less compute to train is bearish; replies say no. A 0-point post links CNBC relaying a WSJ report that OpenAI missed a revenue target; I did not read it.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "CNBC"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> NVDA_Stock (24 posts in the hot list via the scan; the weekend thread read, no story broke there).",
+              "html": "<p><strong>Read:</strong> NVDA_Stock (24 posts in the hot list via the scan; the weekend thread read, no story broke there). <strong>Sources checked:</strong> NVIDIA SEC filings, the NVIDIA Newsroom and investor events, all by WebSearch only. Direct EDGAR fetches were attempted and needed approval that an unattended run cannot grant.</p>",
+              "text": "Read: NVDA_Stock (24 posts in the hot list via the scan; the weekend thread read, no story broke there). Sources checked: NVIDIA SEC filings, the NVIDIA Newsroom and investor events, all by WebSearch only. Direct EDGAR fetches were attempted and needed approval that an unattended run cannot grant.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none found.",
+              "html": "<p><strong>Announced, not discussed:</strong> none found. Search shows no NVIDIA press release dated 2 to 5 December; the 1 December GTC D.C. releases were covered last run. The 12b-25 notice is covered under Must know.</p>",
+              "text": "Announced, not discussed: none found. Search shows no NVIDIA press release dated 2 to 5 December; the 1 December GTC D.C. releases were covered last run. The 12b-25 notice is covered under Must know. Unconfirmed · web search only, EDGAR and the Newsroom not read",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · web search only, EDGAR and the Newsroom not read</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none flagged by the scan.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none flagged by the scan.</p>",
+              "text": "Flagged terms set aside: none flagged by the scan.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "NVDA stock digest",
@@ -2114,18 +2282,20 @@
       "items": [
         {
           "headline": "<strong>Congressional testimony on Megaspeed and Alice Huang.</strong>",
-          "html": "<p><strong>Congressional testimony on Megaspeed and Alice Huang.</strong> Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of &quot;willful blindness&quot;. Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Senate Banking Chairman Tim Scott requested a public hearing with Huang on 3 December and with Lutnick on 10 December; reports say the dates were not final.</p>",
-          "text": "Congressional testimony on Megaspeed and Alice Huang. Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of \"willful blindness\". Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Senate Banking Chairman Tim Scott requested a public hearing with Huang on 3 December and with Lutnick on 10 December; reports say the dates were not final. Reported · CNBC and CNBC on the interview; Axios and Al Jazeera on the Senate dates; all via search · 2026-12-02",
+          "html": "<p><strong>Congressional testimony on Megaspeed and Alice Huang.</strong> Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of &quot;willful blindness&quot;. Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Outlets reporting on the House interview transcript say Huang admitted some messages with Trump were deleted by an auto-delete setting, per Meeks, though ABC reports he answered &quot;I don't recall&quot; when asked directly. Huang testified in public before Senate Banking on 3 December as sole witness, saying decoupling would &quot;concede 40, 50, 60% of the world to China&quot;. Lutnick's requested Senate Banking date is 10 December; reports said it was not final.</p>",
+          "text": "Congressional testimony on Megaspeed and Alice Huang. Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of \"willful blindness\". Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Outlets reporting on the House interview transcript say Huang admitted some messages with Trump were deleted by an auto-delete setting, per Meeks, though ABC reports he answered \"I don't recall\" when asked directly. Huang testified in public before Senate Banking on 3 December as sole witness, saying decoupling would \"concede 40, 50, 60% of the world to China\". Lutnick's requested Senate Banking date is 10 December; reports said it was not final. Reported · CNBC on the House interview; ABC News on the messages; the committee's page and the Boston Globe on the Senate hearing; Al Jazeera on Lutnick's date; all via search · 2026-12-05",
           "status": "reported",
-          "status_html": "<p>Reported · <a href=\"https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> on the interview; <a href=\"https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates\" target=\"_blank\" rel=\"noopener noreferrer\">Axios</a> and <a href=\"https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a> on the Senate dates; all via search · 2026-12-02</p>",
-          "updated": "2026-12-02",
+          "status_html": "<p>Reported · <a href=\"https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> on the House interview; <a href=\"https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a> on the messages; <a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\" target=\"_blank\" rel=\"noopener noreferrer\">the committee's page</a> and <a href=\"https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/\" target=\"_blank\" rel=\"noopener noreferrer\">the Boston Globe</a> on the Senate hearing; <a href=\"https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a> on Lutnick's date; all via search · 2026-12-05</p>",
+          "updated": "2026-12-05",
           "sources": [
             "CNBC",
-            "axios.com",
+            "abcnews.com",
+            "banking.senate.gov",
+            "bostonglobe.com",
             "aljazeera.com"
           ],
-          "due": "2026-12-03",
-          "due_label": "Senate Banking's requested hearing date, not confirmed"
+          "due": "2026-12-10",
+          "due_label": "Lutnick's requested Senate Banking date, not confirmed"
         },
         {
           "headline": "<strong>Jensen Huang was reinstated as president, CEO and director on 23 November 2026, eleven days after resigning, and the board itself is now under scrutiny.</strong>",
@@ -2217,18 +2387,18 @@
       "items": [
         {
           "headline": "<strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong>",
-          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. At the UBS conference on 1 December, Kress said, as reported, that the company &quot;needed to follow through with more diligence&quot; on risk disclosures. She also declined to discuss a reported SEC investigation. As of 2 December, EDGAR shows no 10-Q for the quarter ended 25 October. Outlets put the deadline at 4 December; a sub commenter says a five-day extension would take it to 9 December.</p>",
-          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". At the UBS conference on 1 December, Kress said, as reported, that the company \"needed to follow through with more diligence\" on risk disclosures. She also declined to discuss a reported SEC investigation. As of 2 December, EDGAR shows no 10-Q for the quarter ended 25 October. Outlets put the deadline at 4 December; a sub commenter says a five-day extension would take it to 9 December. Verified against the results release and EDGAR for no 10-Q yet; Kress's remarks are Reported via CFO Dive · 2026-12-02",
-          "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a> and <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001045810&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR</a> for no 10-Q yet; Kress's remarks are Reported via <a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener noreferrer\">CFO Dive</a> · 2026-12-02</p>",
-          "updated": "2026-12-02",
+          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. At the UBS conference on 1 December, Kress said, as reported, that the company &quot;needed to follow through with more diligence&quot; on risk disclosures. She also declined to discuss a reported SEC investigation. NVIDIA missed the 4 December deadline and, as reported, filed a Form 12b-25 notice that day citing the board investigation, newly identified material weaknesses in internal control over financial reporting, and a review of controlled-product shipments in Taiwan. The weaknesses, as pasted by a sub commenter, concern senior management's &quot;tone at the top&quot;, unreported relationships, and Speak Up Hotline reports about a former executive officer that were not escalated. The 12b-25 extension runs to 9 December.</p>",
+          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". At the UBS conference on 1 December, Kress said, as reported, that the company \"needed to follow through with more diligence\" on risk disclosures. She also declined to discuss a reported SEC investigation. NVIDIA missed the 4 December deadline and, as reported, filed a Form 12b-25 notice that day citing the board investigation, newly identified material weaknesses in internal control over financial reporting, and a review of controlled-product shipments in Taiwan. The weaknesses, as pasted by a sub commenter, concern senior management's \"tone at the top\", unreported relationships, and Speak Up Hotline reports about a former executive officer that were not escalated. The 12b-25 extension runs to 9 December. Reported · the 12b-25 via CASRAI , not checked on EDGAR; the outlook is Verified against the results release ; Kress's remarks are Reported via CFO Dive · 2026-12-05",
+          "status": "reported",
+          "status_html": "<p>Reported · the 12b-25 via <a href=\"https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026\" target=\"_blank\" rel=\"noopener noreferrer\">CASRAI</a>, not checked on EDGAR; the outlook is <strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a>; Kress's remarks are Reported via <a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener noreferrer\">CFO Dive</a> · 2026-12-05</p>",
+          "updated": "2026-12-05",
           "sources": [
+            "casrai.org",
             "nvidianews.nvidia.com",
-            "SEC filing",
             "cfodive.com"
           ],
-          "due": "2026-12-04",
-          "due_label": "10-Q deadline, as calculated by outlets"
+          "due": "2026-12-09",
+          "due_label": "end of the 12b-25 five-day extension"
         }
       ]
     },
