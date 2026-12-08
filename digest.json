@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-08",
   "meta": {
     "feed": "nvda_stock",
     "title": "NVDA Stock Digest",
@@ -22,6 +22,243 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-08",
+      "title": "NVDA stock digest",
+      "intro_html": "<p>The sub is waiting on the delayed 10-Q, due by 9 December, and spent this run on the weekend's political news. Attorney General Blanche said the Justice Department has no evidence that Huang or NVIDIA committed a crime, and Trump praised Ted Cruz for defending the company. The House posted the transcript of general counsel Tim Teter's interview, and Moore Threads reported a 20,000-GPU cluster. The 10-Q had still not been filed when this run checked. Official sources were checked by search only, because direct EDGAR fetches need approval an unattended run cannot give.</p>",
+      "sections": [
+        {
+          "heading": "Must know",
+          "category": "mustknow",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The 10-Q is due by 9 December and was still not filed, and Semafor reports that some directors would rather take more time.</strong>",
+              "html": "<p><strong>The 10-Q is due by 9 December and was still not filed, and Semafor reports that some directors would rather take more time.</strong> The 4 December late-filing notice says NVIDIA &quot;intends to file its Form 10-Q within the extension period&quot;, per Yahoo Finance.</p>\n<ul>\n<li><strong>Why it matters:</strong> As reported by Yahoo Finance, the notice also says that management's and PwC's conclusions on internal control over financial reporting for fiscal 2026 &quot;should no longer be relied upon&quot;. If some directors prefer to wait, the company could miss the extended deadline as well. On the sub, the most common reply to price questions is that nothing matters until the 10-Q is out.</li>\n<li><strong>What to watch:</strong> the 10-Q by 9 December; one commenter in the Putin chips thread (under China below) calls it &quot;that Dec 9th SEC filing&quot;. The NVIDIA SEC filings page, as summarised by search, also lists a Form 144 dated 7 December, a notice of a proposed insider sale; I could not see whose it is.</li>\n<li><strong>Numbers:</strong> none checked. A daily-thread commenter put the premarket price at 134, then 132, on 8 December. Another said the stock was &quot;Down 48% from ATH just over 2 months&quot;. Both are as posted.</li>\n<li><strong>Caveats:</strong> One search summary says the figures themselves are not being restated, but I could not read the notice to confirm that. The Semafor report on directors comes through Yahoo Finance relaying Investing.com, not from Semafor. A <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yfd9hz/\" target=\"_blank\" rel=\"noopener noreferrer\">0-point post</a> speculates that the delay is CFO Kress's leverage over the board; it gives no source, and commenters do not back it.</li>\n<li><strong>Read next:</strong> <a href=\"https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance: Nvidia delays its 10-Q and says past internal-control sign-offs &quot;should no longer be relied upon&quot;</a></li>\n</ul>",
+              "text": "The 10-Q is due by 9 December and was still not filed, and Semafor reports that some directors would rather take more time. The 4 December late-filing notice says NVIDIA \"intends to file its Form 10-Q within the extension period\", per Yahoo Finance. Why it matters: As reported by Yahoo Finance, the notice also says that management's and PwC's conclusions on internal control over financial reporting for fiscal 2026 \"should no longer be relied upon\". If some directors prefer to wait, the company could miss the extended deadline as well. On the sub, the most common reply to price questions is that nothing matters until the 10-Q is out. What to watch: the 10-Q by 9 December; one commenter in the Putin chips thread (under China below) calls it \"that Dec 9th SEC filing\". The NVIDIA SEC filings page, as summarised by search, also lists a Form 144 dated 7 December, a notice of a proposed insider sale; I could not see whose it is. Numbers: none checked. A daily-thread commenter put the premarket price at 134, then 132, on 8 December. Another said the stock was \"Down 48% from ATH just over 2 months\". Both are as posted. Caveats: One search summary says the figures themselves are not being restated, but I could not read the notice to confirm that. The Semafor report on directors comes through Yahoo Finance relaying Investing.com, not from Semafor. A 0-point post speculates that the delay is CFO Kress's leverage over the board; it gives no source, and commenters do not back it. Read next: Yahoo Finance: Nvidia delays its 10-Q and says past internal-control sign-offs \"should no longer be relied upon\" Reported · the notice via Yahoo Finance and Filing Insights ; the directors report via Yahoo Finance ; all via search, EDGAR not read",
+              "status": "reported",
+              "status_html": "<p>Reported · the notice via <a href=\"https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a> and <a href=\"https://filinginsights.substack.com/p/nvidias-late-10-q-what-the-sec-form\" target=\"_blank\" rel=\"noopener noreferrer\">Filing Insights</a>; the directors report via <a href=\"https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a>; all via search, EDGAR not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "Yahoo Finance",
+                "filinginsights.substack.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Attorney General Todd Blanche said on 6 December that the Justice Department has &quot;absolutely&quot; no evidence that Huang or NVIDIA committed a crime, and that the export-control probes continue.</strong>",
+              "html": "<p><strong>Attorney General Todd Blanche said on 6 December that the Justice Department has &quot;absolutely&quot; no evidence that Huang or NVIDIA committed a crime, and that the export-control probes continue.</strong> It is the run's most-commented news post (127 comments), and a daily-thread commenter links <a href=\"https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC's report</a>.</p>\n<ul>\n<li><strong>Why it matters:</strong> It is the first on-record statement from the Justice Department since Huang's testimony. As summarised in search results, Blanche said the open investigations concern chips that reach China through downstream companies, not NVIDIA itself.</li>\n<li><strong>What to watch:</strong> any charges in the Megaspeed investigation, which Justice said in November it leads.</li>\n<li><strong>Numbers:</strong> none.</li>\n<li><strong>Caveats:</strong> As reported, Blanche said new evidence could still lead to charges, declined to say whether Huang himself was ever investigated, and stopped short of the exoneration Trump has described. In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yecvz4/\" target=\"_blank\" rel=\"noopener noreferrer\">127-comment thread</a>, most top replies dismiss the statement because Blanche was Trump's personal lawyer. One commenter notes that intermediaries have been indicted for diverting NVIDIA chips since 2025, and argues NVIDIA would already be under investigation if it had broken export law.</li>\n<li><strong>Read next:</strong> <a href=\"https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC: no evidence Huang or Nvidia committed a crime, but probe continues</a></li>\n</ul>",
+              "text": "Attorney General Todd Blanche said on 6 December that the Justice Department has \"absolutely\" no evidence that Huang or NVIDIA committed a crime, and that the export-control probes continue. It is the run's most-commented news post (127 comments), and a daily-thread commenter links CNBC's report . Why it matters: It is the first on-record statement from the Justice Department since Huang's testimony. As summarised in search results, Blanche said the open investigations concern chips that reach China through downstream companies, not NVIDIA itself. What to watch: any charges in the Megaspeed investigation, which Justice said in November it leads. Numbers: none. Caveats: As reported, Blanche said new evidence could still lead to charges, declined to say whether Huang himself was ever investigated, and stopped short of the exoneration Trump has described. In the 127-comment thread , most top replies dismiss the statement because Blanche was Trump's personal lawyer. One commenter notes that intermediaries have been indicted for diverting NVIDIA chips since 2025, and argues NVIDIA would already be under investigation if it had broken export law. Read next: CNBC: no evidence Huang or Nvidia committed a crime, but probe continues Reported · via search summaries of Stock Analysis and The Standard ; the CNBC article was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · via search summaries of <a href=\"https://stockanalysis.com/news/blanche-no-evidence-huang-nvidia-crimes/\" target=\"_blank\" rel=\"noopener noreferrer\">Stock Analysis</a> and <a href=\"https://www.thestandard.com.hk/world/article/350625/US-AG-sees-no-evidence-Nvidia-CEO-Jensen-Huang-broke-law\" target=\"_blank\" rel=\"noopener noreferrer\">The Standard</a>; the CNBC article was not read</p>",
+              "updated": null,
+              "sources": [
+                "CNBC",
+                "r/NVDA_Stock",
+                "stockanalysis.com",
+                "thestandard.com.hk"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The House posted a 183-page transcript of Teter's 2 December interview, and committee chairs Mast and Moolenaar say it left them &quot;with more questions&quot;.</strong>",
+              "html": "<p><strong>The House posted a 183-page transcript of Teter's 2 December interview, and committee chairs Mast and Moolenaar say it left them &quot;with more questions&quot;.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yfespl/\" target=\"_blank\" rel=\"noopener noreferrer\">Bloomberg post</a> says Teter told lawmakers he did not know &quot;what Jensen was thinking&quot; when he brought personal devices to China. Two commenters say they read the transcript. One calls it &quot;more favorable to Nvidia than negative&quot;. The other says it is &quot;not a smoking gun&quot;, but that &quot;Nobody was clearly in charge of export compliance&quot; and the 2023 diligence on Megaspeed &quot;sounds thin&quot;. As reported elsewhere, Moolenaar said Teter disclosed a &quot;secret agreement&quot; with Beijing tied to China's approval of the Mellanox deal; see China below.</p>",
+              "text": "The House posted a 183-page transcript of Teter's 2 December interview, and committee chairs Mast and Moolenaar say it left them \"with more questions\". The Bloomberg post says Teter told lawmakers he did not know \"what Jensen was thinking\" when he brought personal devices to China. Two commenters say they read the transcript. One calls it \"more favorable to Nvidia than negative\". The other says it is \"not a smoking gun\", but that \"Nobody was clearly in charge of export compliance\" and the 2023 diligence on Megaspeed \"sounds thin\". As reported elsewhere, Moolenaar said Teter disclosed a \"secret agreement\" with Beijing tied to China's approval of the Mellanox deal; see China below. Reported · the transcript's posting and the chairs' statement via Bloomberg as quoted in the thread; the commenters' readings are theirs; the transcript was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · the transcript's posting and the chairs' statement via Bloomberg as quoted in the thread; the commenters' readings are theirs; the transcript was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Trump praised Ted Cruz for &quot;pushing back on Senators who are doing such damage&quot; to NVIDIA, and told a reporter who asked about Huang &quot;We have to protect our brilliant people.&quot;</strong>",
+              "html": "<p><strong>Trump praised Ted Cruz for &quot;pushing back on Senators who are doing such damage&quot; to NVIDIA, and told a reporter who asked about Huang &quot;We have to protect our brilliant people.&quot;</strong> Both are posts of Trump's words, in the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yfvdbt/\" target=\"_blank\" rel=\"noopener noreferrer\">27-point Cruz post</a> and the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yflno1/\" target=\"_blank\" rel=\"noopener noreferrer\">74-point post</a>. The Cruz text calls NVIDIA &quot;perhaps the most important company in the world&quot;. Replies split between thanks and &quot;You know it's bad when the only positive news is coming from Ted Cruz and Donald Trump.&quot;</p>",
+              "text": "Trump praised Ted Cruz for \"pushing back on Senators who are doing such damage\" to NVIDIA, and told a reporter who asked about Huang \"We have to protect our brilliant people.\" Both are posts of Trump's words, in the 27-point Cruz post and the 74-point post . The Cruz text calls NVIDIA \"perhaps the most important company in the world\". Replies split between thanks and \"You know it's bad when the only positive news is coming from Ted Cruz and Donald Trump.\" Single source · quotes as posted; not checked against Truth Social or video",
+              "status": "single-source",
+              "status_html": "<p>Single source · quotes as posted; not checked against Truth Social or video</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A 4-point link post says Trump &quot;faced up to $104 million in Nvidia-linked stock losses&quot; before helping reinstate Huang.</strong>",
+              "html": "<p><strong>A 4-point link post says Trump &quot;faced up to $104 million in Nvidia-linked stock losses&quot; before helping reinstate Huang.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yfy7fa/\" target=\"_blank\" rel=\"noopener noreferrer\">thread</a> has five replies. One asks whether the figure is confused with the &quot;$104M&quot; in the Putin chips story. A search found no report of that figure. Reported coverage instead puts Trump's holdings at $13 million to $58 million, per CBS, and the FT estimates the reinstatement rally added up to $15 million.</p>",
+              "text": "A 4-point link post says Trump \"faced up to $104 million in Nvidia-linked stock losses\" before helping reinstate Huang. The thread has five replies. One asks whether the figure is confused with the \"$104M\" in the Putin chips story. A search found no report of that figure. Reported coverage instead puts Trump's holdings at $13 million to $58 million, per CBS, and the FT estimates the reinstatement rally added up to $15 million. Unconfirmed · searched for the $104 million figure; found only CBS and FT coverage via search",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched for the $104 million figure; found only <a href=\"https://www.cbsnews.com/news/trump-nvidia-stock-jensen-huang/\" target=\"_blank\" rel=\"noopener noreferrer\">CBS</a> and FT coverage via search</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "cbsnews.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Products and data center",
+          "category": "products",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Moore Threads said in a 6 December exchange filing that it delivered 20,000 MTT S5000 GPUs for a single AI cluster, its largest yet.</strong>",
+              "html": "<p><strong>Moore Threads said in a 6 December exchange filing that it delivered 20,000 MTT S5000 GPUs for a single AI cluster, its largest yet.</strong> As reported, the customer, location and contract value were not disclosed. In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yeo9kl/\" target=\"_blank\" rel=\"noopener noreferrer\">32-point thread</a>, the top reply says China is &quot;laser focused&quot; while the US is &quot;infighting and smashing its own homegrown champion&quot;. One commenter links a TechPowerUp report that CXMT has taken 10% of DRAM revenue.</p>",
+              "text": "Moore Threads said in a 6 December exchange filing that it delivered 20,000 MTT S5000 GPUs for a single AI cluster, its largest yet. As reported, the customer, location and contract value were not disclosed. In the 32-point thread , the top reply says China is \"laser focused\" while the US is \"infighting and smashing its own homegrown champion\". One commenter links a TechPowerUp report that CXMT has taken 10% of DRAM revenue. Reported · the filing via Wccftech and others via search; the exchange filing was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · the filing via <a href=\"https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/\" target=\"_blank\" rel=\"noopener noreferrer\">Wccftech</a> and others via search; the exchange filing was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "wccftech.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "China and export controls",
+          "category": "china",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Moolenaar said Teter disclosed that NVIDIA agreed to keep some technology out of the US to win China's 2020 approval of the Mellanox deal.</strong>",
+              "html": "<p><strong>Moolenaar said Teter disclosed that NVIDIA agreed to keep some technology out of the US to win China's 2020 approval of the Mellanox deal.</strong> As reported, Moolenaar did not say what technology, where it had to stay, or whether the commitment still holds, and NVIDIA declined to comment. Reuters could not establish whether it was one of the two conditions China kept confidential. The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yfyyzc/\" target=\"_blank\" rel=\"noopener noreferrer\">2-point Mellanox post</a> has one reply, which says it makes NVIDIA's situation &quot;a lot worse&quot;.</p>",
+              "text": "Moolenaar said Teter disclosed that NVIDIA agreed to keep some technology out of the US to win China's 2020 approval of the Mellanox deal. As reported, Moolenaar did not say what technology, where it had to stay, or whether the commitment still holds, and NVIDIA declined to comment. Reuters could not establish whether it was one of the two conditions China kept confidential. The 2-point Mellanox post has one reply, which says it makes NVIDIA's situation \"a lot worse\". Reported · via The Next Web via search; Moolenaar's statement was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · via <a href=\"https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker\" target=\"_blank\" rel=\"noopener noreferrer\">The Next Web</a> via search; Moolenaar's statement was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "thenextweb.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A link post says Putin &quot;secretly bought $104M in Nvidia AI chips&quot;, and a search found only older investigations with different figures.</strong>",
+              "html": "<p><strong>A link post says Putin &quot;secretly bought $104M in Nvidia AI chips&quot;, and a search found only older investigations with different figures.</strong> The <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yf6ydi/\" target=\"_blank\" rel=\"noopener noreferrer\">180-comment thread</a> mostly says NVIDIA cannot vet every reseller. One commenter says the &quot;Vast majority of that is Jetsons&quot; sold on the open market and routed through third countries. A daily-thread commenter calls the story fake because it first ran in Ukrainian media; that is their claim. The closest match found is Finnish broadcaster Yle's customs-data finding that Russian buyers obtained more than €100 million of NVIDIA components since February 2022; NVIDIA did not answer Yle.</p>",
+              "text": "A link post says Putin \"secretly bought $104M in Nvidia AI chips\", and a search found only older investigations with different figures. The 180-comment thread mostly says NVIDIA cannot vet every reseller. One commenter says the \"Vast majority of that is Jetsons\" sold on the open market and routed through third countries. A daily-thread commenter calls the story fake because it first ran in Ukrainian media; that is their claim. The closest match found is Finnish broadcaster Yle's customs-data finding that Russian buyers obtained more than €100 million of NVIDIA components since February 2022; NVIDIA did not answer Yle. Unconfirmed for the $104 million Putin figure · searched; the Yle finding is Reported via UNN",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> for the $104 million Putin figure · searched; the Yle finding is Reported via <a href=\"https://unn.ua/en/news/russian-companies-purchased-more-than-euro100-million-worth-of-nvidia-components-in-circumvention-of-sanctions-yle\" target=\"_blank\" rel=\"noopener noreferrer\">UNN</a></p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock",
+                "unn.ua"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Lutnick posted that he wants a public Senate Banking hearing, writing &quot;See you on the 17th!&quot;</strong>",
+              "html": "<p><strong>Lutnick posted that he wants a public Senate Banking hearing, writing &quot;See you on the 17th!&quot;</strong> As reported, that follows subpoena warnings from Chairman Tim Scott and Senator John Kennedy, and replaces the 10 December date. No post on the hot list covered it. <a href=\"https://letsdatascience.com/news/lutnick-calls-for-public-senate-hearing-on-nvidia-chip-expor-9e10489b\" target=\"_blank\" rel=\"noopener noreferrer\">source</a></p>",
+              "text": "Lutnick posted that he wants a public Senate Banking hearing, writing \"See you on the 17th!\" As reported, that follows subpoena warnings from Chairman Tim Scott and Senator John Kennedy, and replaces the 10 December date. No post on the hot list covered it. source Reported · via Let's Data Science and the Boston Globe via search; the committee's schedule was not read",
+              "status": "reported",
+              "status_html": "<p>Reported · via <a href=\"https://letsdatascience.com/news/lutnick-calls-for-public-senate-hearing-on-nvidia-chip-expor-9e10489b\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a> and <a href=\"https://www.bostonglobe.com/2026/12/06/nation/gop-lutnick-china-chip-exports/\" target=\"_blank\" rel=\"noopener noreferrer\">the Boston Globe</a> via search; the committee's schedule was not read</p>",
+              "updated": null,
+              "sources": [
+                "letsdatascience.com",
+                "bostonglobe.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Hugging Face CEO Clément Delangue told Face the Nation the controversy feels &quot;almost like a smear campaign&quot;, and the sub agrees.</strong>",
+              "html": "<p><strong>Hugging Face CEO Clément Delangue told Face the Nation the controversy feels &quot;almost like a smear campaign&quot;, and the sub agrees.</strong> In the <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yeq7r7/\" target=\"_blank\" rel=\"noopener noreferrer\">115-point thread</a>, one reply notes Hugging Face has an interest in defending NVIDIA. A search found the quote only through an aggregator citing CBS.</p>",
+              "text": "Hugging Face CEO Clément Delangue told Face the Nation the controversy feels \"almost like a smear campaign\", and the sub agrees. In the 115-point thread , one reply notes Hugging Face has an interest in defending NVIDIA. A search found the quote only through an aggregator citing CBS. Single source · the quote via a Digg post citing Face the Nation; the CBS transcript was not read",
+              "status": "single-source",
+              "status_html": "<p>Single source · the quote via a Digg post citing Face the Nation; the CBS transcript was not read</p>",
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "The sub reads the week&#x27;s stories as a coordinated campaign, and argues among itself about it: a 45-comment post calls the sub &quot;toxic and divisive&quot;, and a 38-…",
+              "html": "<p>The sub reads the week's stories as a coordinated campaign, and argues among itself about it: a <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yfyosj/\" target=\"_blank\" rel=\"noopener noreferrer\">45-comment post</a> calls the sub &quot;toxic and divisive&quot;, and a <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yekjhb/\" target=\"_blank\" rel=\"noopener noreferrer\">38-comment post</a> rebuts &quot;Nvidia is the next Enron&quot; with customers' filings. The run's top post (243 points), titled <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yf86oi/\" target=\"_blank\" rel=\"noopener noreferrer\">&quot;He's going to sell&quot;</a>, is an image post that commenters read as a &quot;Reverse Cramer&quot; buy signal. TrendSpider's <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yfxrvx/\" target=\"_blank\" rel=\"noopener noreferrer\">chart post</a> calls this the first 200-week moving-average test since ChatGPT was new; commenters ask who uses it.</p>",
+              "text": "The sub reads the week's stories as a coordinated campaign, and argues among itself about it: a 45-comment post calls the sub \"toxic and divisive\", and a 38-comment post rebuts \"Nvidia is the next Enron\" with customers' filings. The run's top post (243 points), titled \"He's going to sell\" , is an image post that commenters read as a \"Reverse Cramer\" buy signal. TrendSpider's chart post calls this the first 200-week moving-average test since ChatGPT was new; commenters ask who uses it.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> NVDA_Stock (23 posts in the hot list via the scan; the 7 and 8 December daily threads read, no story broke there).",
+              "html": "<p><strong>Read:</strong> NVDA_Stock (23 posts in the hot list via the scan; the 7 and 8 December daily threads read, no story broke there). <strong>Sources checked:</strong> NVIDIA SEC filings, the NVIDIA Newsroom and investor events, all by WebSearch only. A direct EDGAR fetch was attempted and needed approval that an unattended run cannot grant.</p>",
+              "text": "Read: NVDA_Stock (23 posts in the hot list via the scan; the 7 and 8 December daily threads read, no story broke there). Sources checked: NVIDIA SEC filings, the NVIDIA Newsroom and investor events, all by WebSearch only. A direct EDGAR fetch was attempted and needed approval that an unattended run cannot grant.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none found.",
+              "html": "<p><strong>Announced, not discussed:</strong> none found. Search shows no NVIDIA press release dated 5 to 8 December. The Form 144 dated 7 December is noted under Must know; whose it is was not found.</p>",
+              "text": "Announced, not discussed: none found. Search shows no NVIDIA press release dated 5 to 8 December. The Form 144 dated 7 December is noted under Must know; whose it is was not found. Unconfirmed · web search only, EDGAR and the Newsroom not read",
+              "status": "unconfirmed",
+              "status_html": "<p>Unconfirmed · web search only, EDGAR and the Newsroom not read</p>",
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none flagged by the scan.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none flagged by the scan. Also skipped: a <a href=\"https://www.reddit.com/r/NVDA_Stock/comments/1yf4tp7/\" target=\"_blank\" rel=\"noopener noreferrer\">0-comment post on Jay Puri and Super Micro</a>, which last run's notice comment raised and a search then found nothing on; a 2-point post on Reflection AI's Beam 2 pre-training, which links only Reflection's blog; a data-center runway analysis with no sources; two duplicate &quot;Has Jensen Huang Given The AI Race To China?&quot; link posts; and the &quot;generational opportunity&quot; post, a repeat of a recurring headline.</p>",
+              "text": "Flagged terms set aside: none flagged by the scan. Also skipped: a 0-comment post on Jay Puri and Super Micro , which last run's notice comment raised and a search then found nothing on; a 2-point post on Reflection AI's Beam 2 pre-training, which links only Reflection's blog; a data-center runway analysis with no sources; two duplicate \"Has Jensen Huang Given The AI Race To China?\" link posts; and the \"generational opportunity\" post, a repeat of a recurring headline.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/NVDA_Stock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "NVDA stock digest",
@@ -2282,20 +2519,20 @@
       "items": [
         {
           "headline": "<strong>Congressional testimony on Megaspeed and Alice Huang.</strong>",
-          "html": "<p><strong>Congressional testimony on Megaspeed and Alice Huang.</strong> Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of &quot;willful blindness&quot;. Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Outlets reporting on the House interview transcript say Huang admitted some messages with Trump were deleted by an auto-delete setting, per Meeks, though ABC reports he answered &quot;I don't recall&quot; when asked directly. Huang testified in public before Senate Banking on 3 December as sole witness, saying decoupling would &quot;concede 40, 50, 60% of the world to China&quot;. Lutnick's requested Senate Banking date is 10 December; reports said it was not final.</p>",
-          "text": "Congressional testimony on Megaspeed and Alice Huang. Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of \"willful blindness\". Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Outlets reporting on the House interview transcript say Huang admitted some messages with Trump were deleted by an auto-delete setting, per Meeks, though ABC reports he answered \"I don't recall\" when asked directly. Huang testified in public before Senate Banking on 3 December as sole witness, saying decoupling would \"concede 40, 50, 60% of the world to China\". Lutnick's requested Senate Banking date is 10 December; reports said it was not final. Reported · CNBC on the House interview; ABC News on the messages; the committee's page and the Boston Globe on the Senate hearing; Al Jazeera on Lutnick's date; all via search · 2026-12-05",
+          "html": "<p><strong>Congressional testimony on Megaspeed and Alice Huang.</strong> Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of &quot;willful blindness&quot;. Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Outlets reporting on the House interview transcript say Huang admitted some messages with Trump were deleted by an auto-delete setting, per Meeks, though ABC reports he answered &quot;I don't recall&quot; when asked directly. Huang testified in public before Senate Banking on 3 December as sole witness, saying decoupling would &quot;concede 40, 50, 60% of the world to China&quot;. The House posted a 183-page transcript of Teter's interview on 7 December; Chairs Mast and Moolenaar said it left them &quot;with more questions&quot;, per Bloomberg. After subpoena warnings, Lutnick posted that he wants a public Senate Banking hearing, &quot;See you on the 17th!&quot;, in place of the earlier 10 December date.</p>",
+          "text": "Congressional testimony on Megaspeed and Alice Huang. Huang gave a closed-door interview to three House committees (Foreign Affairs, the China Select Committee and Intelligence) on 1 December 2026, reported as about 12 hours. Ranking member Meeks says Huang conceded under oath that chips were diverted to China, though Meeks's accounts differ on whether he said they were NVIDIA's. Chair Mast accused him of \"willful blindness\". Huang's prepared statement, as pasted on the sub, says NVIDIA complied with export laws and that Megaspeed did not divert chips to his knowledge. General counsel Tim Teter was scheduled for a closed-door House appearance on 2 December. Outlets reporting on the House interview transcript say Huang admitted some messages with Trump were deleted by an auto-delete setting, per Meeks, though ABC reports he answered \"I don't recall\" when asked directly. Huang testified in public before Senate Banking on 3 December as sole witness, saying decoupling would \"concede 40, 50, 60% of the world to China\". The House posted a 183-page transcript of Teter's interview on 7 December; Chairs Mast and Moolenaar said it left them \"with more questions\", per Bloomberg. After subpoena warnings, Lutnick posted that he wants a public Senate Banking hearing, \"See you on the 17th!\", in place of the earlier 10 December date. Reported · CNBC on the House interview; ABC News on the messages; the committee's page and the Boston Globe on the Senate hearing; Let's Data Science on Lutnick's date; the Teter transcript via Bloomberg as quoted on the sub; all via search · 2026-12-08",
           "status": "reported",
-          "status_html": "<p>Reported · <a href=\"https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> on the House interview; <a href=\"https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a> on the messages; <a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\" target=\"_blank\" rel=\"noopener noreferrer\">the committee's page</a> and <a href=\"https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/\" target=\"_blank\" rel=\"noopener noreferrer\">the Boston Globe</a> on the Senate hearing; <a href=\"https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate\" target=\"_blank\" rel=\"noopener noreferrer\">Al Jazeera</a> on Lutnick's date; all via search · 2026-12-05</p>",
-          "updated": "2026-12-05",
+          "status_html": "<p>Reported · <a href=\"https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> on the House interview; <a href=\"https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086\" target=\"_blank\" rel=\"noopener noreferrer\">ABC News</a> on the messages; <a href=\"https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls\" target=\"_blank\" rel=\"noopener noreferrer\">the committee's page</a> and <a href=\"https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/\" target=\"_blank\" rel=\"noopener noreferrer\">the Boston Globe</a> on the Senate hearing; <a href=\"https://letsdatascience.com/news/lutnick-calls-for-public-senate-hearing-on-nvidia-chip-expor-9e10489b\" target=\"_blank\" rel=\"noopener noreferrer\">Let's Data Science</a> on Lutnick's date; the Teter transcript via Bloomberg as quoted on the sub; all via search · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
             "CNBC",
             "abcnews.com",
             "banking.senate.gov",
             "bostonglobe.com",
-            "aljazeera.com"
+            "letsdatascience.com"
           ],
-          "due": "2026-12-10",
-          "due_label": "Lutnick's requested Senate Banking date, not confirmed"
+          "due": "2026-12-17",
+          "due_label": "Lutnick's Senate Banking hearing, as he posted it; not on the committee schedule as checked"
         },
         {
           "headline": "<strong>Jensen Huang was reinstated as president, CEO and director on 23 November 2026, eleven days after resigning, and the board itself is now under scrutiny.</strong>",
@@ -2387,13 +2624,14 @@
       "items": [
         {
           "headline": "<strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong>",
-          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. At the UBS conference on 1 December, Kress said, as reported, that the company &quot;needed to follow through with more diligence&quot; on risk disclosures. She also declined to discuss a reported SEC investigation. NVIDIA missed the 4 December deadline and, as reported, filed a Form 12b-25 notice that day citing the board investigation, newly identified material weaknesses in internal control over financial reporting, and a review of controlled-product shipments in Taiwan. The weaknesses, as pasted by a sub commenter, concern senior management's &quot;tone at the top&quot;, unreported relationships, and Speak Up Hotline reports about a former executive officer that were not escalated. The 12b-25 extension runs to 9 December.</p>",
-          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". At the UBS conference on 1 December, Kress said, as reported, that the company \"needed to follow through with more diligence\" on risk disclosures. She also declined to discuss a reported SEC investigation. NVIDIA missed the 4 December deadline and, as reported, filed a Form 12b-25 notice that day citing the board investigation, newly identified material weaknesses in internal control over financial reporting, and a review of controlled-product shipments in Taiwan. The weaknesses, as pasted by a sub commenter, concern senior management's \"tone at the top\", unreported relationships, and Speak Up Hotline reports about a former executive officer that were not escalated. The 12b-25 extension runs to 9 December. Reported · the 12b-25 via CASRAI , not checked on EDGAR; the outlook is Verified against the results release ; Kress's remarks are Reported via CFO Dive · 2026-12-05",
+          "html": "<p><strong>Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week.</strong> Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed &quot;in the coming weeks&quot;. At the UBS conference on 1 December, Kress said, as reported, that the company &quot;needed to follow through with more diligence&quot; on risk disclosures. She also declined to discuss a reported SEC investigation. NVIDIA missed the 4 December deadline and, as reported, filed a Form 12b-25 notice that day citing the board investigation, newly identified material weaknesses in internal control over financial reporting, and a review of controlled-product shipments in Taiwan. The weaknesses, as pasted by a sub commenter, concern senior management's &quot;tone at the top&quot;, unreported relationships, and Speak Up Hotline reports about a former executive officer that were not escalated. The 12b-25 extension runs to 9 December. As reported by Yahoo Finance, the notice also says management's and PwC's conclusions on internal control for fiscal 2026 &quot;should no longer be relied upon&quot;, and that NVIDIA &quot;intends to file its Form 10-Q within the extension period&quot;. Semafor reports, as relayed, that some directors would rather take more time. The 10-Q was still not filed as of 8 December.</p>",
+          "text": "Fourth-quarter fiscal 2027 outlook: revenue of $130.0 billion, plus or minus 3%, and gross margins of 71.0% to 72.0%, for a quarter that includes an extra week. Given with third-quarter results on 17 November 2026 (revenue $115.8 billion). The outlook assumes no Data Center compute revenue from China. The CFO commentary says the 10-Q will be filed \"in the coming weeks\". At the UBS conference on 1 December, Kress said, as reported, that the company \"needed to follow through with more diligence\" on risk disclosures. She also declined to discuss a reported SEC investigation. NVIDIA missed the 4 December deadline and, as reported, filed a Form 12b-25 notice that day citing the board investigation, newly identified material weaknesses in internal control over financial reporting, and a review of controlled-product shipments in Taiwan. The weaknesses, as pasted by a sub commenter, concern senior management's \"tone at the top\", unreported relationships, and Speak Up Hotline reports about a former executive officer that were not escalated. The 12b-25 extension runs to 9 December. As reported by Yahoo Finance, the notice also says management's and PwC's conclusions on internal control for fiscal 2026 \"should no longer be relied upon\", and that NVIDIA \"intends to file its Form 10-Q within the extension period\". Semafor reports, as relayed, that some directors would rather take more time. The 10-Q was still not filed as of 8 December. Reported · the 12b-25 via CASRAI and Yahoo Finance , not checked on EDGAR; the directors report via Yahoo Finance ; the outlook is Verified against the results release ; Kress's remarks are Reported via CFO Dive · 2026-12-08",
           "status": "reported",
-          "status_html": "<p>Reported · the 12b-25 via <a href=\"https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026\" target=\"_blank\" rel=\"noopener noreferrer\">CASRAI</a>, not checked on EDGAR; the outlook is <strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a>; Kress's remarks are Reported via <a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener noreferrer\">CFO Dive</a> · 2026-12-05</p>",
-          "updated": "2026-12-05",
+          "status_html": "<p>Reported · the 12b-25 via <a href=\"https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026\" target=\"_blank\" rel=\"noopener noreferrer\">CASRAI</a> and <a href=\"https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a>, not checked on EDGAR; the directors report via <a href=\"https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html\" target=\"_blank\" rel=\"noopener noreferrer\">Yahoo Finance</a>; the outlook is <strong>Verified</strong> against <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\" target=\"_blank\" rel=\"noopener noreferrer\">the results release</a>; Kress's remarks are Reported via <a href=\"https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/\" target=\"_blank\" rel=\"noopener noreferrer\">CFO Dive</a> · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
             "casrai.org",
+            "Yahoo Finance",
             "nvidianews.nvidia.com",
             "cfodive.com"
           ],
@@ -2490,14 +2728,15 @@
       "items": [
         {
           "headline": "<strong>Why Megaspeed was never put on the entity list.</strong>",
-          "html": "<p><strong>Why Megaspeed was never put on the entity list.</strong> As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its &quot;no sell&quot; list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges. The 1 December deadline for Lutnick's answers has passed; this run did not check whether he replied.</p>",
-          "text": "Why Megaspeed was never put on the entity list. As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its \"no sell\" list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges. The 1 December deadline for Lutnick's answers has passed; this run did not check whether he replied. Reported · Axios via AI Weekly ; the joint statement via CNBC , not read at source · 2026-11-17",
+          "html": "<p><strong>Why Megaspeed was never put on the entity list.</strong> As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its &quot;no sell&quot; list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges. The 1 December deadline for Lutnick's answers has passed; this run did not check whether he replied. On 6 December Attorney General Blanche said the department has &quot;absolutely&quot; no evidence that Huang or NVIDIA committed a crime, that the open probes concern chips reaching China through downstream companies, and that new evidence could still lead to charges, as reported.</p>",
+          "text": "Why Megaspeed was never put on the entity list. As reported by Axios, Treasury Secretary Bessent pressed Commerce Secretary Lutnick on it, and House Democrats want written answers from Lutnick by 1 December on what his officials knew. On 16 November, Commerce and Justice said in a joint statement, as reported, that they began investigating Megaspeed in 2024, that NVIDIA put it on its \"no sell\" list in June 2025 after Commerce asked for its sales records, and that the Justice Department now leads a criminal investigation of Megaspeed. No charges have been announced, and the statement does not mention Jensen Huang. Watch for charges. The 1 December deadline for Lutnick's answers has passed; this run did not check whether he replied. On 6 December Attorney General Blanche said the department has \"absolutely\" no evidence that Huang or NVIDIA committed a crime, that the open probes concern chips reaching China through downstream companies, and that new evidence could still lead to charges, as reported. Reported · Axios via AI Weekly ; the joint statement via CNBC , not read at source; Blanche via Stock Analysis via search · 2026-12-08",
           "status": "reported",
-          "status_html": "<p>Reported · Axios via <a href=\"https://aiweekly.co/alerts/bessent-confronts-lutnick-over-megaspeed-entity-list-delay\" target=\"_blank\" rel=\"noopener noreferrer\">AI Weekly</a>; the joint statement via <a href=\"https://www.cnbc.com/2026/11/17/megaspeed-investigation-nvidia-jensen-huang.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a>, not read at source · 2026-11-17</p>",
-          "updated": "2026-11-17",
+          "status_html": "<p>Reported · Axios via <a href=\"https://aiweekly.co/alerts/bessent-confronts-lutnick-over-megaspeed-entity-list-delay\" target=\"_blank\" rel=\"noopener noreferrer\">AI Weekly</a>; the joint statement via <a href=\"https://www.cnbc.com/2026/11/17/megaspeed-investigation-nvidia-jensen-huang.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a>, not read at source; Blanche via <a href=\"https://stockanalysis.com/news/blanche-no-evidence-huang-nvidia-crimes/\" target=\"_blank\" rel=\"noopener noreferrer\">Stock Analysis</a> via search · 2026-12-08</p>",
+          "updated": "2026-12-08",
           "sources": [
             "aiweekly.co",
-            "CNBC"
+            "CNBC",
+            "stockanalysis.com"
           ],
           "due": "2026-12-01",
           "due_label": "House Democrats' deadline for Lutnick's answers"
@@ -2526,6 +2765,19 @@
             "Investing.com",
             "cnn.com",
             "letsdatascience.com"
+          ],
+          "due": null,
+          "due_label": null
+        },
+        {
+          "headline": "<strong>A confidential Mellanox commitment to China.</strong>",
+          "html": "<p><strong>A confidential Mellanox commitment to China.</strong> House China Committee Chair Moolenaar said on 2 December that Teter disclosed NVIDIA agreed to keep some technology out of the US to win China's 2020 approval of the Mellanox deal. As reported, he did not say what technology or whether it still holds; NVIDIA declined to comment, and Reuters could not tie it to either of the two confidential approval conditions. Watch for the technology to be named, or for an NVIDIA statement.</p>",
+          "text": "A confidential Mellanox commitment to China. House China Committee Chair Moolenaar said on 2 December that Teter disclosed NVIDIA agreed to keep some technology out of the US to win China's 2020 approval of the Mellanox deal. As reported, he did not say what technology or whether it still holds; NVIDIA declined to comment, and Reuters could not tie it to either of the two confidential approval conditions. Watch for the technology to be named, or for an NVIDIA statement. Reported · The Next Web via search; Moolenaar's statement not read · 2026-12-08",
+          "status": "reported",
+          "status_html": "<p>Reported · <a href=\"https://thenextweb.com/news/nvidia-mellanox-china-approval-lawmaker\" target=\"_blank\" rel=\"noopener noreferrer\">The Next Web</a> via search; Moolenaar's statement not read · 2026-12-08</p>",
+          "updated": "2026-12-08",
+          "sources": [
+            "thenextweb.com"
           ],
           "due": null,
           "due_label": null
